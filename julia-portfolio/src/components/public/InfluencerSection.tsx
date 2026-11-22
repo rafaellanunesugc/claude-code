@@ -3,6 +3,8 @@ import type { Translations } from "@/lib/i18n/translations";
 import { PercentBar } from "@/components/ui/PercentBar";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
+const SHOW_PLATFORM_METRICS = false;
+
 type Metrics = Translations["influencer"]["metrics"];
 
 function PlatformPanel({
@@ -71,6 +73,9 @@ export function InfluencerSection({ t }: { t: Translations["influencer"] }) {
       <div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
         <SectionHeading number="05" eyebrow={t.eyebrow} title={t.title} subtitle={t.subtitle} />
 
+        {/* Métricas escondidas até a Júlia ter números para mostrar.
+            Para voltar a exibir, trocar SHOW_PLATFORM_METRICS para true. */}
+        {SHOW_PLATFORM_METRICS && (
         <div className="mt-14 grid gap-6 lg:grid-cols-2">
           <PlatformPanel
             data={t.metrics.instagram}
@@ -80,6 +85,7 @@ export function InfluencerSection({ t }: { t: Translations["influencer"] }) {
           />
           <PlatformPanel data={t.metrics.tiktok} t={t.metrics} handle={SOCIAL_HANDLES.tiktok} />
         </div>
+        )}
 
         <div className="mt-12 flex flex-col gap-4 border-t border-ink-900/15 pt-8 md:flex-row md:items-baseline md:gap-10">
           <p className="text-[11px] uppercase tracking-[0.25em] text-ink-700">{t.profileTopicsTitle}</p>
