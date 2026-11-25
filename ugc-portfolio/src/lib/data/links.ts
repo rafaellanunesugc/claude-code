@@ -168,8 +168,8 @@ export const SETUP_ITEMS: SetupItem[] = [
   {
     category: "Iluminação",
     name: "Bastão de Luz Ulanzi UA20",
-    store: "Shopee",
-    href: "https://s.shopee.com.br/9Kjl3C1asN",
+    store: "Mercado Livre",
+    href: "https://meli.la/2uZv7n8",
     image: "/images/setup/bastao-luz-ulanzi-ua20.jpg",
   },
   { category: "Iluminação", name: "Rebatedor Fotográfico", store: "Shopee", href: "https://s.shopee.com.br/5VVYZUjV5t" },
