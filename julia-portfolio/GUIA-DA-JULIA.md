@@ -52,7 +52,7 @@ o site é só conversar com o Claude.
 6. Na página que abrir, clique no link **uploading an existing file**.
 7. Abra a pasta **portfolio-julia** no seu computador, selecione **tudo o que está dentro
    dela** (no Mac: Cmd + A; no Windows: Ctrl + A) e **arraste para a página do GitHub**.
-   - ⚠️ Arraste o **conteúdo** da pasta, e não a pasta em si. No GitHub, o arquivo
+    - ⚠️ Arraste o **conteúdo** da pasta, e não a pasta em si. No GitHub, o arquivo
      `package.json` tem que aparecer logo na primeira lista, e não dentro de outra pasta.
 8. Espere carregar tudo e clique em **Commit changes**.
 
@@ -64,7 +64,7 @@ o site é só conversar com o Claude.
 2. Escolha o plano **Hobby** e entre com **Continue with GitHub**, autorizando o acesso.
 3. Clique em **Add New… → Project**.
 4. Na lista, encontre **portfolio-julia** e clique em **Import**.
-   - Se ele não aparecer, clique no link para ajustar as permissões do GitHub e dê acesso a
+    - Se ele não aparecer, clique no link para ajustar as permissões do GitHub e dê acesso a
      esse repositório.
 5. Não precisa mudar nada: a Vercel reconhece sozinha que é um site Next.js.
    Clique em **Deploy**.
@@ -93,11 +93,11 @@ Um domínio é o endereço "bonito" do site, como **juliailidia.com.br**.
 2. Digite o seu domínio (ex.: `juliailidia.com.br`) e clique em **Add**.
 3. A Vercel vai mostrar o que precisa ser configurado. O jeito mais simples é trocar os
    **servidores DNS** do domínio no registro.br:
-   - No **registro.br**, entre no painel do seu domínio, procure a opção de
+    - No **registro.br**, entre no painel do seu domínio, procure a opção de
      **alterar servidores DNS** e coloque:
-     - `ns1.vercel-dns.com`
-     - `ns2.vercel-dns.com`
-   - Se a Vercel mostrar outras instruções, siga as da Vercel.
+        - `ns1.vercel-dns.com`
+        - `ns2.vercel-dns.com`
+    - Se a Vercel mostrar outras instruções, siga as da Vercel.
 4. Espere. Pode levar de alguns minutos até 24 a 48 horas para o domínio começar a funcionar.
    Quando estiver tudo certo, a Vercel mostra um ✅ ao lado do domínio.
 5. Depois, peça ao Claude: *"Meu domínio agora é juliailidia.com.br, atualiza no site."*
@@ -135,6 +135,7 @@ Se não gostou, é só dizer ao Claude o que quer diferente, antes de publicar.
 Fale com o Claude como se falasse com uma pessoa. Alguns exemplos:
 
 **Textos**
+
 - *"Troca a frase do topo para 'Verdade que vende'. Atualiza a versão em inglês também."*
 - *"No Sobre mim, troca o texto entre colchetes por esta curiosidade: …"*
 - *"Meu prazo de entrega é de 7 dias úteis e o prazo expresso é de 3 dias. Atualiza no site e
@@ -142,18 +143,22 @@ Fale com o Claude como se falasse com uma pessoa. Alguns exemplos:
 - *"Eu emito nota fiscal como MEI. Coloca isso no site."*
 
 **Depoimentos e marcas**
+
 - *"Adiciona este depoimento da marca X: '…' – Nome, cargo, empresa."*
 - *"Fechei meu primeiro trabalho com a marca Y! Adiciona a logo dela nas marcas atendidas."*
   (mande a logo junto)
 
 **Números e métricas** (quando você tiver)
+
 - *"Mostra de novo as métricas do Instagram com estes números: …"* (mande o print do painel)
 
 **Visual**
+
 - *"Muda a ordem das seções: coloca o portfólio logo depois do topo."*
 - *"Esconde a seção de perguntas frequentes por enquanto."*
 
 **Dicas**
+
 - Peça **uma coisa de cada vez**. Fica mais fácil conferir.
 - Sempre confira no **link de prévia** antes de publicar.
 - Se algo ficar estranho, peça: *"Desfaz a última mudança."*
@@ -166,13 +171,14 @@ Fale com o Claude como se falasse com uma pessoa. Alguns exemplos:
 
 1. No app do YouTube, toque no **+** e escolha **Enviar um vídeo**. Pode ser como Short.
 2. Na tela de detalhes, em **Visibilidade**, escolha **Não listado**.
-   - "Não listado" = só quem tem o link vê. O vídeo não aparece no seu canal nem na busca.
-   - ⚠️ **Não** escolha "Privado": vídeo privado não toca no site.
+    - "Não listado" = só quem tem o link vê. O vídeo não aparece no seu canal nem na busca.
+    - ⚠️ **Não** escolha "Privado": vídeo privado não toca no site.
 3. Publique, toque em **Compartilhar** e depois em **Copiar link**.
 
 **2. Mande para o Claude neste formato:**
 
 > Adiciona esse vídeo no portfólio:
+>
 > - Link: https://youtube.com/shorts/…
 > - Categoria: UGC *(ou Influenciadora)*
 > - Nicho: Skincare *(Maquiagem, Moda, Alimentação, Decoração…)*
@@ -180,6 +186,7 @@ Fale com o Claude como se falasse com uma pessoa. Alguns exemplos:
 > - Título: …
 
 **Outros pedidos úteis:**
+
 - *"Tira o vídeo da Cotih do portfólio."*
 - *"Coloca o vídeo do espelho como primeiro da lista."*
 - *"Os 3 vídeos de decoração são da marca X. Atualiza."*
@@ -190,10 +197,10 @@ Fale com o Claude como se falasse com uma pessoa. Alguns exemplos:
 
 1. Na conversa com o Claude, **anexe a foto** (clipe 📎 ou arraste a imagem para a conversa).
 2. Diga onde ela vai:
-   - *"Usa essa foto na seção Estúdio."*
-   - *"Troca a foto de capa por essa."*
-   - *"Usa essa foto só na seção de Contato."*
-   - *"Adiciona essas fotos na seção de bastidores."*
+    - *"Usa essa foto na seção Estúdio."*
+    - *"Troca a foto de capa por essa."*
+    - *"Usa essa foto só na seção de Contato."*
+    - *"Adiciona essas fotos na seção de bastidores."*
 
 **Dicas de foto:** vertical, boa luz, boa resolução (a foto original do celular, sem
 compressão do WhatsApp).
