@@ -8,7 +8,6 @@ import type { ContentCategory, PortfolioVideo } from "@/lib/data/placeholders";
 import type { Translations } from "@/lib/i18n/translations";
 
 const ALL_CATEGORIES = "todos";
-const ALL_NICHES = "todos";
 
 export function Portfolio({
   t,
@@ -18,7 +17,6 @@ export function Portfolio({
   videos: PortfolioVideo[];
 }) {
   const [category, setCategory] = useState<string>(ALL_CATEGORIES);
-  const [niche, setNiche] = useState<string>(ALL_NICHES);
 
   const categories = [
     { key: ALL_CATEGORIES, label: t.filters.todos },
@@ -34,26 +32,18 @@ export function Portfolio({
     [videos, category]
   );
 
-  const niches = useMemo(() => {
-    const seen = new Set<string>();
-    const ordered: string[] = [];
+  const rows = useMemo(() => {
+    const order: string[] = [];
+    const groups = new Map<string, PortfolioVideo[]>();
     for (const video of videosInCategory) {
-      if (!seen.has(video.niche)) {
-        seen.add(video.niche);
-        ordered.push(video.niche);
+      if (!groups.has(video.niche)) {
+        groups.set(video.niche, []);
+        order.push(video.niche);
       }
+      groups.get(video.niche)!.push(video);
     }
-    return ordered;
+    return order.map((niche) => ({ niche, items: groups.get(niche)! }));
   }, [videosInCategory]);
-
-  function handleCategoryChange(next: string) {
-    setCategory(next);
-    setNiche(ALL_NICHES);
-  }
-
-  const filteredVideos = videosInCategory.filter(
-    (video) => niche === ALL_NICHES || video.niche === niche
-  );
 
   return (
     <section id="portfolio" className="bg-cream py-16">
@@ -68,7 +58,7 @@ export function Portfolio({
           {categories.map((item) => (
             <button
               key={item.key}
-              onClick={() => handleCategoryChange(item.key)}
+              onClick={() => setCategory(item.key)}
               className={cn(
                 "rounded-full border px-4 py-2 text-sm font-semibold transition",
                 category === item.key
@@ -81,45 +71,30 @@ export function Portfolio({
           ))}
         </div>
 
-        {category !== ALL_CATEGORIES && niches.length > 0 && (
-          <div className="mt-3 flex flex-wrap gap-2 border-t border-ink-900/10 pt-3">
-            <button
-              onClick={() => setNiche(ALL_NICHES)}
-              className={cn(
-                "rounded-full border px-3.5 py-1.5 text-xs font-semibold transition",
-                niche === ALL_NICHES
-                  ? "border-brand-600 bg-brand-600 text-white"
-                  : "border-ink-900/15 bg-white text-ink-700 hover:bg-ink-900/5"
-              )}
-            >
-              {t.filters.todos}
-            </button>
-            {niches.map((item) => (
-              <button
-                key={item}
-                onClick={() => setNiche(item)}
-                className={cn(
-                  "rounded-full border px-3.5 py-1.5 text-xs font-semibold transition",
-                  niche === item
-                    ? "border-brand-600 bg-brand-600 text-white"
-                    : "border-ink-900/15 bg-white text-ink-700 hover:bg-ink-900/5"
-                )}
-              >
-                {item}
-              </button>
-            ))}
-          </div>
-        )}
-
-        <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
-          {filteredVideos.map((video) => (
-            <VideoPlayer
-              key={video.id}
-              video={video}
-              title={video.title ?? t.videoTitles[video.id] ?? video.id}
-              formatLabel={video.format ?? video.niche}
-              categoryLabel={t.filters[video.category]}
-            />
+        <div className="mt-8 space-y-8">
+          {rows.map((row) => (
+            <div key={row.niche}>
+              <div className="flex items-baseline gap-2">
+                <h3 className="text-sm font-bold uppercase tracking-wide text-ink-900">
+                  {row.niche}
+                </h3>
+                <span className="text-xs font-medium text-ink-700/50">
+                  {String(row.items.length).padStart(2, "0")}
+                </span>
+              </div>
+              <div className="mt-3 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                {row.items.map((video) => (
+                  <div key={video.id} className="w-44 flex-none snap-start sm:w-56">
+                    <VideoPlayer
+                      video={video}
+                      title={video.title ?? t.videoTitles[video.id] ?? video.id}
+                      formatLabel={video.format ?? video.niche}
+                      categoryLabel={t.filters[video.category]}
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
           ))}
         </div>
       </div>

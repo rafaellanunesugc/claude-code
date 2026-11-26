@@ -114,10 +114,7 @@ export type Translations = {
     eyebrow: string;
     title: string;
     subtitle: string;
-    resultLabel: string;
-    testimonialLabel: string;
-    verifiedLabel: string;
-    items: { caption: string; footnote: string; image?: string }[];
+    items: { category: string; caption: string; name?: string; meta?: string; image?: string }[];
   };
   faq: {
     eyebrow: string;
@@ -330,7 +327,7 @@ export const translations: Record<Locale, Translations> = {
       titleSuffix: "formas de trabalhar comigo",
       localNote:
         "Atendimento presencial em Goiânia-GO e Jataí-GO, datas a combinar conforme disponibilidade na região.",
-      scrollHint: "Arraste pro lado pra ver tudo · cada serviço abre no WhatsApp.",
+      scrollHint: "Tudo que posso entregar pra sua marca · cada serviço abre no WhatsApp.",
       ctaLabel: "Solicitar orçamento",
       formats: [
         {
@@ -407,7 +404,7 @@ export const translations: Record<Locale, Translations> = {
     portfolio: {
       title: "Portfólio",
       subtitle:
-        "Clique num nicho pra filtrar · clique num vídeo pra assistir.",
+        "Arraste pra ver os vídeos de cada nicho · clique pra assistir.",
       filters: { todos: "Todos", influenciadora: "Influenciadora", ugc: "UGC" },
       videoTitles: {
         "influencer-1": "Rotina de skincare (exemplo)",
@@ -423,36 +420,41 @@ export const translations: Record<Locale, Translations> = {
     photos: {
       eyebrow: "Fotos",
       title: "Bastidores e resultados em imagem",
-      subtitle: "Fotos reais de gravações, produtos e entregas pras marcas que já trabalhei.",
+      subtitle: "Arraste pra ver fotos reais de gravações, produtos e entregas pras marcas que já trabalhei.",
     },
     feedbacks: {
       eyebrow: "Feedbacks",
       title: "O que estão falando do meu trabalho",
       subtitle: "Feedbacks e resultados verdadeiros de trabalhos que já entreguei.",
-      resultLabel: "Print de resultado",
-      testimonialLabel: "Depoimento",
-      verifiedLabel: "Feedback real",
       items: [
         {
+          category: "Resultado",
           caption:
             "Print de resultado de reels orgânico, no meu perfil. O objetivo do vídeo era apresentar o serviço da minha cabeleireira de corte de cabelo. Mas isso prova o quanto é importante um bom storytelling no conteúdo, porque foi a partir disso que eu consegui fazer a retenção e a viralização desse conteúdo: linguagem simples, resultado, vídeo dinâmico, com uma boa história que conectava com o meu público.",
-          footnote: "152,8 mil visualizações · 236 novos seguidores · colab. com @jaqueilumina",
+          name: "Resultado orgânico",
+          meta: "152,8 mil visualizações · 236 novos seguidores · colab. com @jaqueilumina",
           image: "/images/resultado-reel-corte-cabelo-2.png",
         },
         {
+          category: "Qualidade",
           caption:
             "“Oi Rafa, passando pra te parabenizar sobre sua entrega. Você é muito competente, ágil e criativa. No mês que vem te chamaremos para uma nova campanha. Parabéns.”",
-          footnote: "Cliente recorrente, nicho de beleza",
+          name: "Cliente recorrente",
+          meta: "Nicho de beleza",
         },
         {
+          category: "Performance",
           caption:
-            "“Rafa o vídeo que você produziu foi muito bom para nossas campanhas! Deu um ar menos propaganda e mais comunidade, eu sempre falo o que funciona no orgânico tende a funcionar no pago, vai ser um vídeo atemporal e ainda irei usar muito.” (Fernanda Carneiro, Gestora de Tráfego Pago do Peça Rara)",
-          footnote: "Depoimento",
+            "“Rafa o vídeo que você produziu foi muito bom para nossas campanhas! Deu um ar menos propaganda e mais comunidade, eu sempre falo o que funciona no orgânico tende a funcionar no pago, vai ser um vídeo atemporal e ainda irei usar muito.”",
+          name: "Fernanda Carneiro",
+          meta: "Gestora de Tráfego Pago, Peça Rara",
         },
         {
+          category: "Alinhamento",
           caption:
             "“Nós amamos muuuito o seu trabalho! ✨ Os conteúdos ficaram incríveis e você conseguiu captar super bem a ideia que queríamos transmitir, deixando-a muito natural e com a sua personalidade. Além de ser super solícita durante todo o processo e cumprir os prazos certinho 🌸 Ficamos muito felizes com o resultado e com a parceria. Com certeza vamos querer trabalhar juntas mais vezes! Foi um prazer ter você com a gente 💜”",
-          footnote: "Geovana, Gerente de Conteúdo da Bloomie Wellness",
+          name: "Geovana",
+          meta: "Gerente de Conteúdo, Bloomie Wellness",
         },
       ],
     },
@@ -706,7 +708,7 @@ export const translations: Record<Locale, Translations> = {
       titleSuffix: "ways to work with me",
       localNote:
         "In-person services available in Goiânia-GO and Jataí-GO, Brazil, dates to be arranged based on availability in the region.",
-      scrollHint: "Scroll sideways to see it all · each service opens on WhatsApp.",
+      scrollHint: "Everything I can deliver for your brand · each service opens on WhatsApp.",
       ctaLabel: "Request a quote",
       formats: [
         {
@@ -783,7 +785,7 @@ export const translations: Record<Locale, Translations> = {
     portfolio: {
       title: "Portfolio",
       subtitle:
-        "Click a niche to filter · click a video to watch.",
+        "Swipe through each niche's videos · click to watch.",
       filters: { todos: "All", influenciadora: "Influencer", ugc: "UGC" },
       videoTitles: {
         "influencer-1": "Skincare routine (example)",
@@ -799,36 +801,41 @@ export const translations: Record<Locale, Translations> = {
     photos: {
       eyebrow: "Photos",
       title: "Behind the scenes and results in pictures",
-      subtitle: "Real photos from shoots, products and deliveries for brands I've worked with.",
+      subtitle: "Swipe through real photos from shoots, products and deliveries for brands I've worked with.",
     },
     feedbacks: {
       eyebrow: "Feedbacks",
       title: "What people are saying about my work",
       subtitle: "Real feedback and results from work I've already delivered.",
-      resultLabel: "Result screenshot",
-      testimonialLabel: "Testimonial",
-      verifiedLabel: "Real feedback",
       items: [
         {
+          category: "Results",
           caption:
             "Result screenshot from an organic reel on my own profile. The video's goal was to promote my hairdresser's haircut service. But it proves how important good storytelling is in content, because that's what drove the retention and virality of this piece: simple language, a clear payoff, dynamic editing, and a story that connected with my audience.",
-          footnote: "152.8K views · 236 new followers · collab with @jaqueilumina",
+          name: "Organic result",
+          meta: "152.8K views · 236 new followers · collab with @jaqueilumina",
           image: "/images/resultado-reel-corte-cabelo-2.png",
         },
         {
+          category: "Quality",
           caption:
             "“Hi Rafa, just wanted to congratulate you on your delivery. You're very competent, quick and creative. We'll bring you on for a new campaign next month. Congrats.”",
-          footnote: "Repeat client, beauty niche",
+          name: "Repeat client",
+          meta: "Beauty niche",
         },
         {
+          category: "Performance",
           caption:
-            "“Rafa, the video you produced was great for our campaigns! It felt less like an ad and more like community, what works organically tends to work paid too. It's a timeless video and I'll keep using it a lot.” (Fernanda Carneiro, Paid Traffic Manager at Peça Rara)",
-          footnote: "Testimonial",
+            "“Rafa, the video you produced was great for our campaigns! It felt less like an ad and more like community, what works organically tends to work paid too. It's a timeless video and I'll keep using it a lot.”",
+          name: "Fernanda Carneiro",
+          meta: "Paid Traffic Manager, Peça Rara",
         },
         {
+          category: "Alignment",
           caption:
             "“We loooove your work so much! ✨ The content turned out amazing and you really captured the idea we wanted to convey, making it feel very natural and full of your own personality. On top of that, you were super attentive throughout the whole process and always kept to the deadlines 🌸 We're so happy with the result and the partnership. We'll definitely want to work together again! It was a pleasure having you with us 💜”",
-          footnote: "Geovana, Content Manager at Bloomie Wellness",
+          name: "Geovana",
+          meta: "Content Manager, Bloomie Wellness",
         },
       ],
     },

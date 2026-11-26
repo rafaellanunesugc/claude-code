@@ -15,19 +15,18 @@ export function Photos({ t }: { t: Translations["photos"] }) {
         </h2>
         <p className="mt-2 max-w-2xl text-ink-700">{t.subtitle}</p>
 
-        <div className="mt-8 columns-2 gap-4 sm:columns-3 md:columns-4 [&>*]:mb-4">
+        <div className="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {PORTFOLIO_PHOTOS.map((photo) => (
             <div
               key={photo.src}
-              className="relative w-full overflow-hidden rounded-2xl border border-ink-900/10 shadow-soft"
+              className="relative aspect-[4/5] w-40 flex-none snap-start overflow-hidden rounded-2xl border border-ink-900/10 shadow-soft sm:w-52"
             >
               <Image
                 src={photo.src}
                 alt={photo.alt}
-                width={600}
-                height={750}
-                sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, 25vw"
-                className="h-auto w-full object-cover"
+                fill
+                sizes="(max-width: 640px) 40vw, 25vw"
+                className="object-cover"
               />
             </div>
           ))}
