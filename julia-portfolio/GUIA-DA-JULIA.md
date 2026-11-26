@@ -197,7 +197,6 @@ Fale com o Claude como se falasse com uma pessoa. Alguns exemplos:
 
 1. Na conversa com o Claude, **anexe a foto** (clipe 📎 ou arraste a imagem para a conversa).
 2. Diga onde ela vai:
-    - *"Usa essa foto na seção Estúdio."*
     - *"Troca a foto de capa por essa."*
     - *"Usa essa foto só na seção de Contato."*
     - *"Adiciona essas fotos na seção de bastidores."*
@@ -213,13 +212,11 @@ Use exatamente o nome do arquivo que vai substituir:
 |---|---|
 | `foto-capa.jpg` | Topo do site (foto em arco) |
 | `about.jpg` | Sobre mim e Contato |
-| `portrait-2.jpg` | Estúdio |
 
 ---
 
 ## O que ainda falta preencher no seu site
 
-- [ ] Foto do **estúdio** (seu cantinho de gravação)
 - [ ] Marca e produto dos **3 vídeos de decoração**
 - [ ] **Prazo de entrega** padrão e expresso
 - [ ] Se você **emite nota fiscal**

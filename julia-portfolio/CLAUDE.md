@@ -24,7 +24,7 @@ funcionando, e explique em poucas linhas o que mudou.
 - `public/images/` — fotos do site:
   - `foto-capa.jpg` — topo do site (foto em arco)
   - `about.jpg` — seção "Sobre mim" e seção "Contato"
-  - `portrait-2.jpg` — seção "Estúdio" (ainda é um placeholder)
+  - A seção "Estúdio" não tem foto (decisão da Júlia).
 - `tailwind.config.ts` — paleta de cores (#2E1A10, #795239, #B0947A, #E1D3C1, #FFFBF4).
 - `src/app/layout.tsx` — fontes (Tenor Sans + Cormorant Garamond).
 - `src/components/public/` — as seções da página. A ordem delas está em `PageContent.tsx`.

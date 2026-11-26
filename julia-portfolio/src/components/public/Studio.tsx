@@ -1,29 +1,16 @@
-import Image from "next/image";
-import { SITE_NAME } from "@/lib/site";
 import type { Translations } from "@/lib/i18n/translations";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function Studio({ t }: { t: Translations["studio"] }) {
   return (
     <section className="bg-cream">
-      <div className="mx-auto grid max-w-7xl gap-14 px-5 py-20 md:grid-cols-12 md:items-center md:px-10 md:py-28">
-        <div className="relative md:col-span-5">
-          <div className="absolute left-4 top-4 h-full w-full border border-wine-300" aria-hidden />
-          <div className="relative aspect-[4/5] w-full overflow-hidden">
-            <Image
-              src="/images/portrait-2.jpg"
-              alt={`${SITE_NAME} gravando`}
-              fill
-              sizes="(max-width: 768px) 100vw, 40vw"
-              className="object-cover"
-            />
-          </div>
+      <div className="mx-auto grid max-w-7xl gap-14 px-5 py-20 md:grid-cols-12 md:px-10 md:py-28">
+        <div className="md:col-span-4">
+          <SectionHeading number="02" eyebrow={t.eyebrow} title={t.title} />
         </div>
 
-        <div className="md:col-span-7 md:pl-8">
-          <SectionHeading number="02" eyebrow={t.eyebrow} title={t.title} />
-
-          <div className="mt-10 divide-y divide-ink-900/10 border-y border-ink-900/10">
+        <div className="md:col-span-7 md:col-start-6">
+          <div className="divide-y divide-ink-900/10 border-y border-ink-900/10">
             {t.items.map((item, index) => (
               <div key={item.title} className="grid gap-2 py-6 sm:grid-cols-[3rem_1fr]">
                 <span className="font-display text-lg italic text-wine-700">

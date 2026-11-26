@@ -28,8 +28,8 @@ Acesse http://localhost:3000
     uma logo (arquivos em `public/images/logos/`).
   - `PORTFOLIO_PHOTOS` — começa vazio; a seção de fotos só aparece com pelo menos uma foto.
   - `SOCIAL_LINKS`, `SOCIAL_HANDLES` e `WHATSAPP_NUMBER` — contatos.
-- Fotos (hoje são placeholders): `public/images/foto-capa.jpg` (topo),
-  `public/images/about.jpg` (Sobre mim e Contato), `public/images/portrait-2.jpg` (Estúdio).
+- Fotos: `public/images/foto-capa.jpg` (topo),
+  `public/images/about.jpg` (Sobre mim e Contato).
 - Cores: `tailwind.config.ts` (paleta neutra provisória — trocar pela paleta da Júlia).
 - Fontes: `src/app/layout.tsx` (Playfair Display + Inter, provisórias).
 
