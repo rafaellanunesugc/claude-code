@@ -102,13 +102,12 @@ export const PORTFOLIO_VIDEOS: PortfolioVideo[] = [
 // Se esta lista ficar vazia, o portfólio volta a mostrar os vídeos de exemplo.
 //
 // Arquivos originais: pasta "Vídeos para portfólio" no Google Drive.
-// TODO: o vídeo da Cotih ainda não está na pasta do Drive.
 export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
   {
     id: "mantecorp-epidrat",
     category: "ugc",
     niche: "Skincare",
-    youtubeId: "",
+    youtubeId: "HLgXwhBlaG8",
     gradient: "from-brand-300 via-wine-400 to-ink-800",
     format: "Mantecorp",
   },
@@ -116,7 +115,7 @@ export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     id: "sephora-camuflador",
     category: "ugc",
     niche: "Maquiagem",
-    youtubeId: "",
+    youtubeId: "Cosl0Uu5Fp4",
     gradient: "from-wine-300 via-brand-500 to-ink-900",
     format: "Sephora",
   },
@@ -124,7 +123,7 @@ export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     id: "nars-base",
     category: "ugc",
     niche: "Maquiagem",
-    youtubeId: "",
+    youtubeId: "e0gtU410IJ8",
     gradient: "from-ink-800 via-wine-500 to-brand-300",
     format: "NARS",
   },
@@ -132,7 +131,7 @@ export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     id: "constance-salto",
     category: "ugc",
     niche: "Moda",
-    youtubeId: "",
+    youtubeId: "H85AAHdn0cg",
     gradient: "from-brand-500 via-ink-800 to-wine-300",
     format: "Constance",
   },
@@ -140,7 +139,7 @@ export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     id: "cotih-blusa",
     category: "ugc",
     niche: "Moda",
-    youtubeId: "",
+    youtubeId: "f5vwl6xWKL0",
     gradient: "from-wine-400 via-brand-300 to-ink-800",
     format: "Cotih",
   },
@@ -148,9 +147,31 @@ export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     id: "prove-saudavel-bolo",
     category: "ugc",
     niche: "Alimentação",
-    youtubeId: "",
+    youtubeId: "iHVQEUoJS8A",
     gradient: "from-wine-200 via-brand-500 to-ink-900",
     format: "Prove Saudável",
+  },
+  // TODO: confirmar com a Júlia as marcas/produtos dos vídeos de decoração.
+  {
+    id: "decoracao-1",
+    category: "ugc",
+    niche: "Decoração",
+    youtubeId: "7nnbkCf4UZY",
+    gradient: "from-wine-200 via-brand-400 to-ink-800",
+  },
+  {
+    id: "decoracao-2",
+    category: "ugc",
+    niche: "Decoração",
+    youtubeId: "rpyyjeAfZCQ",
+    gradient: "from-brand-300 via-ink-800 to-wine-300",
+  },
+  {
+    id: "decoracao-espelho",
+    category: "ugc",
+    niche: "Decoração",
+    youtubeId: "YupE13r2PVs",
+    gradient: "from-ink-800 via-wine-400 to-brand-200",
   },
 ];
 
