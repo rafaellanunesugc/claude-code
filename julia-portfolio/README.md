@@ -4,10 +4,12 @@ Site público de portfólio (UGC Creator / Influenciadora), sem painel administr
 de dados — 100% estático. O contato ("Solicitar proposta") abre direto o WhatsApp com uma
 mensagem pronta.
 
+> 👉 **Júlia, comece pelo arquivo [GUIA-DA-JULIA.md](GUIA-DA-JULIA.md)**: ele explica como
+> colocar o site no ar e como fazer mudanças com o Claude.
+
 ## Como rodar localmente
 
 ```bash
-cd julia-portfolio
 npm install
 npm run dev
 ```
@@ -34,6 +36,6 @@ Acesse http://localhost:3000
 ## Deploy na Vercel
 
 1. Em [vercel.com](https://vercel.com), **Add New > Project** e importe o repositório.
-2. Em **Root Directory**, coloque `julia-portfolio`.
-3. **Deploy** — não precisa de variáveis de ambiente.
-4. Domínio próprio: **Settings > Domains**.
+2. **Deploy** — a Vercel detecta o Next.js sozinha e não precisa de variáveis de ambiente.
+3. Domínio próprio: **Settings > Domains**.
+4. Cada mudança que entra na branch `main` atualiza o site automaticamente.
