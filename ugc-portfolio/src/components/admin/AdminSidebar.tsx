@@ -9,9 +9,6 @@ const GESTAO_URL = "https://claude.ai/artifact/KKcJtABfgpEb9sJGLAsMHR";
 
 const NAV_ITEMS = [
   { href: "/admin/mensagens", label: "Mensagens" },
-  { href: "/admin/funil", label: "Funil de marcas" },
-  { href: "/admin/propostas", label: "Propostas" },
-  { href: "/admin/entregas", label: "Entregas" },
   { href: "/admin/metricas", label: "Métricas" },
 ];
 
@@ -48,7 +45,7 @@ export function AdminSidebar() {
         >
           Painel de gestão ↗
           <span className="block text-xs font-normal text-ink-700">
-            Astra Studio: faturamento, prospecção, roteiros
+            Astra Studio: prospecção, orçamentos, faturamento, roteiros
           </span>
         </a>
       </div>
