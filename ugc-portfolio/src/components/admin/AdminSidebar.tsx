@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { signOutAction } from "@/lib/actions/admin";
 
+const GESTAO_URL = "https://claude.ai/artifact/KKcJtABfgpEb9sJGLAsMHR";
+
 const NAV_ITEMS = [
   { href: "/admin/mensagens", label: "Mensagens" },
   { href: "/admin/funil", label: "Funil de marcas" },
@@ -38,6 +40,17 @@ export function AdminSidebar() {
             </Link>
           ))}
         </nav>
+        <a
+          href={GESTAO_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 block rounded-lg border border-brand-600/30 bg-brand-600/5 px-3 py-2 text-sm font-semibold text-brand-600 hover:bg-brand-600/10"
+        >
+          Painel de gestão ↗
+          <span className="block text-xs font-normal text-ink-700">
+            Astra Studio: faturamento, prospecção, roteiros
+          </span>
+        </a>
       </div>
       <form action={signOutAction}>
         <button
