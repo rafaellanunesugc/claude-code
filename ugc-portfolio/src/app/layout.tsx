@@ -20,14 +20,17 @@ const displayFont = localFont({
   ],
   variable: "--font-display",
 });
-// Raleway (texto corrido).
+// Plus Jakarta Sans (texto corrido).
 const bodyFont = localFont({
   src: [
-    { path: "../fonts/raleway/Raleway-Thin.woff2", weight: "100 200", style: "normal" },
-    { path: "../fonts/raleway/Raleway-Light.woff2", weight: "300", style: "normal" },
-    { path: "../fonts/raleway/Raleway-Regular.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/raleway/Raleway-Medium.woff2", weight: "500", style: "normal" },
-    { path: "../fonts/raleway/Raleway-SemiBold.woff2", weight: "600 900", style: "normal" },
+    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-200.woff2", weight: "100 200", style: "normal" },
+    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-300.woff2", weight: "300", style: "normal" },
+    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-400.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-400-italic.woff2", weight: "400", style: "italic" },
+    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-500.woff2", weight: "500", style: "normal" },
+    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-600.woff2", weight: "600", style: "normal" },
+    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-700.woff2", weight: "700", style: "normal" },
+    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-800.woff2", weight: "800 900", style: "normal" },
   ],
   variable: "--font-sans",
 });
