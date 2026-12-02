@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import { SITE_URL } from "@/lib/site";
@@ -21,17 +22,8 @@ const displayFont = localFont({
   variable: "--font-display",
 });
 // Plus Jakarta Sans (texto corrido).
-const bodyFont = localFont({
-  src: [
-    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-200.woff2", weight: "100 200", style: "normal" },
-    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-300.woff2", weight: "300", style: "normal" },
-    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-400.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-400-italic.woff2", weight: "400", style: "italic" },
-    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-500.woff2", weight: "500", style: "normal" },
-    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-600.woff2", weight: "600", style: "normal" },
-    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-700.woff2", weight: "700", style: "normal" },
-    { path: "../fonts/plus-jakarta-sans/PlusJakartaSans-800.woff2", weight: "800 900", style: "normal" },
-  ],
+const bodyFont = Plus_Jakarta_Sans({
+  subsets: ["latin"],
   variable: "--font-sans",
 });
 
