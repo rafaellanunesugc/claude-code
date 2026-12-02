@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display } from "next/font/google";
+import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import { SITE_URL } from "@/lib/site";
@@ -15,39 +15,8 @@ const signatureFont = localFont({
   src: "../fonts/tan-mon-cheri.ttf",
   variable: "--font-signature",
 });
-// TT Commons Pro (fonte real de texto). Não recebemos o peso "Regular",
-// então o texto comum (400, sem classe de peso) usa o ExtraLight — mais
-// perto de uma leitura normal do que o DemiBold, que fica pesado demais
-// pra parágrafo. DemiBold fica reservado pra quando algo pede negrito
-// médio de propósito (font-medium/font-semibold).
-const bodyFont = localFont({
-  src: [
-    {
-      path: "../fonts/tt-commons/TT-Commons-Thin.otf",
-      weight: "100",
-      style: "normal",
-    },
-    {
-      path: "../fonts/tt-commons/TT-Commons-ExtraLight.otf",
-      weight: "200 400",
-      style: "normal",
-    },
-    {
-      path: "../fonts/tt-commons/TT-Commons-DemiBold.otf",
-      weight: "500 600",
-      style: "normal",
-    },
-    {
-      path: "../fonts/tt-commons/TT-Commons-DemiBold-Italic.otf",
-      weight: "200 600",
-      style: "italic",
-    },
-    {
-      path: "../fonts/tt-commons/TT-Commons-ExtraBold.otf",
-      weight: "700 900",
-      style: "normal",
-    },
-  ],
+const bodyFont = Plus_Jakarta_Sans({
+  subsets: ["latin"],
   variable: "--font-sans",
 });
 
