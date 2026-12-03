@@ -37,20 +37,19 @@ export function ChristmasLights({ className }: { className?: string }) {
         {Array.from({ length: BULB_COUNT }).map((_, i) => {
           const x = i * STEP;
           const color = BULB_COLORS[i % BULB_COLORS.length];
-          const delay = (i * 0.37) % 2.6;
-          const duration = 1.8 + (i % 3) * 0.4;
+          const delay = (i * 0.41) % 1.6;
+          const duration = 1.0 + (i % 3) * 0.3;
           return (
             <g key={i} transform={`translate(${x}, ${DIP_Y})`}>
               <line x1={0} y1={-6} x2={0} y2={0} stroke="#3F2916" strokeOpacity={0.4} strokeWidth={1.5} />
               <circle
-                r={9}
+                r={13}
                 fill={color}
                 className="xmas-bulb-glow"
                 style={{ animationDelay: `${delay}s`, animationDuration: `${duration}s` }}
-                opacity={0.35}
               />
               <circle
-                r={4.5}
+                r={6}
                 fill={color}
                 className="xmas-bulb"
                 style={{ animationDelay: `${delay}s`, animationDuration: `${duration}s` }}
@@ -77,12 +76,14 @@ export function ChristmasLights({ className }: { className?: string }) {
           animation-timing-function: ease-in-out;
         }
         @keyframes xmas-twinkle {
-          0%, 100% { opacity: 1; transform: scale(1); }
-          50% { opacity: 0.45; transform: scale(0.82); }
+          0%, 20% { opacity: 1; }
+          50% { opacity: 0.12; }
+          80%, 100% { opacity: 1; }
         }
         @keyframes xmas-twinkle-glow {
-          0%, 100% { opacity: 0.45; transform: scale(1.1); }
-          50% { opacity: 0.15; transform: scale(0.85); }
+          0%, 20% { opacity: 0.55; transform: scale(1); }
+          50% { opacity: 0.08; transform: scale(0.7); }
+          80%, 100% { opacity: 0.55; transform: scale(1); }
         }
         @media (prefers-reduced-motion: reduce) {
           .xmas-bulb, .xmas-bulb-glow {
