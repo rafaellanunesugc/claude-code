@@ -1,10 +1,12 @@
 import Image from "next/image";
 import type { Translations } from "@/lib/i18n/translations";
 import { Star } from "@/components/ui/Star";
+import { ChristmasLights } from "@/components/public/ChristmasLights";
 
 export function Hero({ t }: { t: Translations["hero"] }) {
   return (
-    <section id="topo" className="bg-cream pb-12 pt-12 md:pb-16 md:pt-20">
+    <section id="topo" className="relative overflow-hidden bg-cream pb-12 pt-12 md:pb-16 md:pt-20">
+      <ChristmasLights className="absolute inset-x-0 top-0 h-12 md:h-16" />
       <div className="mx-auto max-w-6xl px-5">
         <div className="grid items-center gap-10 md:grid-cols-[1fr_1.1fr]">
           <div>
