@@ -9,8 +9,8 @@ export function whatsappLink(message: string) {
   return `https://wa.me/55${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
-// Página do CRIA (método/curso da Rafa).
-export const CRIA_HREF = "https://criametodo.netlify.app";
+// Botão do CRIA: abre o WhatsApp da Rafa com mensagem pronta.
+export const CRIA_HREF = whatsappLink("Oi, Rafa! Vim pelo seu link da bio e quero saber mais sobre o CRIA.");
 
 export const LINKS_PROFILE = {
   name: "Rafa Nunes",
@@ -18,7 +18,7 @@ export const LINKS_PROFILE = {
   bio: "Crio vídeos UGC e conteúdo de influência que fazem as marcas serem lembradas. E ensino quem tá começando a transformar conteúdo em parceria paga.",
   photo: "/images/fotos/foto-estudio-bege.jpg",
   stats: [
-    { value: "+60", label: "marcas atendidas" },
+    { value: "+80", label: "marcas atendidas" },
     { value: "25K", label: "seguidores" },
     { value: "+15", label: "alunas" },
   ],
@@ -34,7 +34,7 @@ export const MENTORIA = {
     "30 dias comigo, só você e eu. Nada de aula genérica: tudo pensado pro seu perfil, o seu nicho e o seu momento, até você fechar com marcas.",
   proof: [
     { value: "+15", label: "alunas mentoradas" },
-    { value: "+60", label: "marcas que eu já atendi" },
+    { value: "+80", label: "marcas que eu já atendi" },
   ],
   steps: [
     { title: "Posicionamento e perfil", text: "Bio e direção pra marca entender quem você é logo de cara." },

@@ -92,7 +92,7 @@ const FAQ: [string, string][] = [
   ["Tem exclusividade?", "Exclusividade de nicho é possível, com conversa e investimento extra."],
   ["Qual o prazo de entrega?", "Até 7 dias úteis depois que o produto chega. Expresso em 48h, sob consulta."],
 ];
-const PROOF = ["+60 marcas", "+110 campanhas", "435K views Nivea", "entrega em 7 dias", "emito nota fiscal"];
+const PROOF = ["+80 marcas", "+110 campanhas", "435K views Nivea", "entrega em 7 dias", "emito nota fiscal"];
 const BRANDS = "Dove · Pantene · Eudora · Riachuelo · E-lens · Growth · Herbéra · Peça Rara · Novo Mundo";
 
 const label: CSSProperties = {
@@ -229,7 +229,7 @@ export function ContratarFlow() {
             />
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ font: `600 15px ${SANS}` }}>Rafa Nunes</div>
-              <div style={{ font: `400 11.5px ${MONO}`, color: C.muted }}>UGC creator · +60 marcas</div>
+              <div style={{ font: `400 11.5px ${MONO}`, color: C.muted }}>UGC creator · +80 marcas</div>
             </div>
             <span style={{ font: `500 11px ${MONO}`, color: C.muted, whiteSpace: "nowrap" }}>{stepLabel}</span>
           </div>

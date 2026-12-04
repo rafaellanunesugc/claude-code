@@ -28,7 +28,7 @@ import {
 export const metadata: Metadata = {
   title: "Rafa Nunes | UGC Creator",
   description:
-    "UGC Creator, influenciadora e mentora de creators. +60 marcas atendidas e +15 alunas. Portfólio, mentoria individual, cupons de desconto e contato para parcerias.",
+    "UGC Creator, influenciadora e mentora de creators. +80 marcas atendidas e +15 alunas. Portfólio, mentoria individual, cupons de desconto e contato para parcerias.",
   alternates: { canonical: "/" },
   // Prévia ao mandar o link (WhatsApp, Instagram etc.). A imagem vem de app/opengraph-image.png.
   openGraph: {

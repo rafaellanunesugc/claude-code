@@ -176,7 +176,7 @@ export const translations: Record<Locale, Translations> = {
       availability: "Disponível para novas campanhas",
       tagline: "vídeos que conectam e vendem",
       stats: [
-        { value: "+60", label: "marcas atendidas" },
+        { value: "+80", label: "marcas atendidas" },
         { value: "25K", label: "seguidores" },
       ],
       ctaPrimary: "Solicitar proposta",
@@ -557,7 +557,7 @@ export const translations: Record<Locale, Translations> = {
       availability: "Available for new campaigns",
       tagline: "videos that connect and sell",
       stats: [
-        { value: "+60", label: "brands served" },
+        { value: "+80", label: "brands served" },
         { value: "25K", label: "followers" },
       ],
       ctaPrimary: "Request a quote",
