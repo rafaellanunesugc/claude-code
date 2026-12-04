@@ -16,13 +16,13 @@ import {
   themeStyle,
 } from "@/components/links/editorial";
 import {
-  BRAND_LINKS,
   COUPONS,
   LINKS_PROFILE,
   LINKS_SOCIALS,
   SETUP_INTRO,
   SETUP_ITEMS,
   whatsappLink,
+  CRIA_HREF,
 } from "@/lib/data/links";
 
 export const metadata: Metadata = {
@@ -44,11 +44,12 @@ export default function LinksPage() {
   const withPhoto = SETUP_ITEMS.filter((item) => item.image);
   const textOnly = SETUP_ITEMS.filter((item) => !item.image);
 
-  const index = [
-    { title: "Sou marca", href: "#marca" },
-    { title: "Mentoria", href: "#mentoria" },
-    { title: "Meu setup", href: "#setup" },
-    { title: "Cupons", href: "#cupons" },
+  // Caminhos principais de quem chega pelo link da bio.
+  const paths = [
+    { title: "CRIA", description: "O método pra transformar conteúdo em profissão", href: CRIA_HREF },
+    { title: "Portfólio", description: "Pra marcas: meus vídeos e como me contratar", href: "#marca" },
+    { title: "Achadinhos", description: "O que eu uso pra gravar, com link", href: "#setup" },
+    { title: "Cupons", description: "Descontos das marcas que eu uso", href: "#cupons" },
   ];
 
   return (
@@ -69,6 +70,16 @@ export default function LinksPage() {
             Vamos conversar? <ArrowUpRight className="h-3.5 w-3.5" />
           </a>
         </header>
+
+        {/* Caminhos */}
+        <nav aria-label="Caminhos" className="pt-8">
+          <Eyebrow>Comece por aqui</Eyebrow>
+          <div className="mt-4 border-t border-duo/20">
+            {paths.map((item, i) => (
+              <IndexRow key={item.title} n={i + 1} title={item.title} description={item.description} href={item.href} />
+            ))}
+          </div>
+        </nav>
 
         {/* Abertura */}
         <section className="py-10">
@@ -92,31 +103,45 @@ export default function LinksPage() {
           </div>
         </section>
 
-        {/* Índice */}
-        <section className="pb-12">
-          <Eyebrow>Comece por aqui</Eyebrow>
-          <Headline>O que você procura?</Headline>
-          <div className="mt-6 grid grid-cols-2 gap-x-6 border-t border-duo/20">
-            {index.map((item, i) => (
-              <a key={item.title} href={item.href} className="group flex items-center gap-3 border-b border-duo/20 py-5">
-                <span className="text-sm text-duo/60">{pad(i + 1)}</span>
-                <span className="flex-1 font-bold">{item.title}</span>
-                <ArrowUpRight className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </a>
-            ))}
-          </div>
-        </section>
       </div>
 
       {/* Para marcas */}
       <section id="marca" className="scroll-mt-4 bg-duo py-14 text-duo-off">
         <div className="mx-auto max-w-md px-5">
           <Eyebrow light>Para marcas</Eyebrow>
-          <Headline light>Seu produto na rotina de verdade.</Headline>
-          <div className="mt-6 border-t border-duo-off/25">
-            {BRAND_LINKS.map((link, i) => (
-              <IndexRow key={link.title} n={i + 1} title={link.title} description={link.description} href={link.href} light />
-            ))}
+          <Headline light>Vídeos que vendem pra sua marca.</Headline>
+          <p className="mt-5 leading-relaxed text-duo-off/80">Escolha como prefere começar.</p>
+          <div className="mt-8 space-y-4">
+            {/* Opção 1: contratar direto (destaque) */}
+            <a href="/contratar" className="group block bg-duo-off p-6 text-duo transition hover:opacity-95">
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-duo/70">Opção 01</p>
+              <p className="mt-3 font-name text-3xl font-extrabold uppercase leading-none tracking-tight">Contratar a Rafa</p>
+              <p className="mt-3 text-sm leading-relaxed text-duo/80">
+                Responda 4 perguntas rápidas, veja vídeos parecidos que eu já fiz e mande o briefing pronto no WhatsApp.
+              </p>
+              <span className="mt-5 inline-flex items-center gap-6 bg-duo px-5 py-3.5 text-sm font-semibold text-duo-off">
+                Quero contratar <ArrowUpRight className="h-4 w-4" />
+              </span>
+            </a>
+            {/* Opção 2: portfólio, sempre puxando pra contratação */}
+            <div className="border border-duo-off/30 p-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-duo-off/70">Opção 02</p>
+              <p className="mt-3 font-name text-3xl font-extrabold uppercase leading-none tracking-tight">Ver o portfólio</p>
+              <p className="mt-3 text-sm leading-relaxed text-duo-off/80">
+                Vídeos, marcas que já confiaram em mim e resultados. Gostou do que viu? Me contrata em 2 minutos.
+              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <a
+                  href="/portfolio"
+                  className="inline-flex items-center gap-2 border border-duo-off/50 px-5 py-3 text-sm font-semibold transition hover:bg-duo-off hover:text-duo"
+                >
+                  Ver portfólio <ArrowUpRight className="h-4 w-4" />
+                </a>
+                <a href="/contratar" className="text-sm font-semibold underline underline-offset-4">
+                  ou contratar a Rafa
+                </a>
+              </div>
+            </div>
           </div>
           <p className="mt-6 text-sm text-duo-off/75">
             Prefere e-mail?{" "}

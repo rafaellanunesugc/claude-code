@@ -9,6 +9,9 @@ export function whatsappLink(message: string) {
   return `https://wa.me/55${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
+// Página do CRIA (método/curso da Rafa).
+export const CRIA_HREF = "https://criametodo.netlify.app";
+
 export const LINKS_PROFILE = {
   name: "Rafa Nunes",
   role: "UGC Creator · Influenciadora · Mentora de Creators",
@@ -21,24 +24,6 @@ export const LINKS_PROFILE = {
   ],
   email: "rafaellanunes.contato@gmail.com",
 };
-
-// Seção "Sou marca"
-export const BRAND_LINKS = [
-  {
-    title: "Ver meu portfólio",
-    description: "Meus vídeos, as marcas que já confiaram em mim e como eu trabalho",
-    href: "/portfolio",
-    icon: "briefcase" as const,
-    featured: true,
-  },
-  {
-    title: "Solicitar orçamento",
-    description: "Me chama no WhatsApp com a sua ideia de campanha e receba uma proposta sob medida",
-    href: whatsappLink("Olá, Rafa! Sou de uma marca e gostaria de solicitar um orçamento para uma campanha."),
-    icon: "send" as const,
-    featured: false,
-  },
-];
 
 // Seção "Sou creator": a mentoria em destaque, seguida dos outros produtos.
 export const MENTORIA = {
@@ -137,7 +122,7 @@ export const SETUP_INTRO: {
 } = {
   // Foto opcional do topo da aba (ex.: você com a câmera). Sem foto, o cartão fica só com o texto.
   photo: undefined,
-  eyebrow: "Indicações",
+  eyebrow: "Achadinhos",
   title: "O que eu uso",
   accent: "pra gravar.",
   text: "Os equipamentos da minha rotina de criação. E lembra: você pode começar com o que já tem!",
