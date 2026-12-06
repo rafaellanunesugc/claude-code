@@ -97,6 +97,10 @@ export function OptionNoite() {
               </li>
             ))}
           </ul>
+          <div className="mt-8 rounded-2xl border border-[#E7A9B4]/40 p-6">
+            <p className={`${serif.className} text-2xl leading-snug text-[#E7A9B4]`}>{M.personal.title}</p>
+            <p className="mt-3 leading-relaxed text-[#F3E6DD]/80">{M.personal.text}</p>
+          </div>
         </section>
 
         <section className="pt-16">

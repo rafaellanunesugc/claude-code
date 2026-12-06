@@ -91,6 +91,10 @@ export function OptionPop() {
               </span>
             ))}
           </div>
+          <div className="mt-6 rounded-3xl bg-[#6B1430] p-6 text-white">
+            <p className="font-display text-xl font-bold leading-snug">✨ {M.personal.title}</p>
+            <p className="mt-3 leading-relaxed text-white/85">{M.personal.text}</p>
+          </div>
         </section>
 
         <section className="pt-14">

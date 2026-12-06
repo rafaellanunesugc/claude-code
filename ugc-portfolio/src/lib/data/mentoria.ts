@@ -16,7 +16,7 @@ export const MENTORIA_PAGE = {
   proof: [
     { value: "+110", label: "campanhas pra marcas" },
     { value: "+15", label: "alunas mentoradas" },
-    { value: "1:1", label: "só você e eu" },
+    { value: "2", label: "vagas por mês" },
   ],
 
   audience: {
@@ -57,6 +57,12 @@ export const MENTORIA_PAGE = {
     "Negociação e quanto cobrar",
     "A parte burocrática: contrato, nota e prazos",
   ],
+
+  // Aviso de que a mentoria é personalizada (logo depois de "O que você aprende").
+  personal: {
+    title: "Nenhuma mentoria é igual a outra.",
+    text: "Esses temas são a base do que você precisa saber. Mas a gente define juntas onde concentrar os seus esforços, de acordo com o seu nível. Se edição não é prioridade pra você agora, a gente foca em posicionamento e portfólio, por exemplo.",
+  },
 
   steps: [
     { title: "Posicionamento e perfil", text: "Seu perfil arrumado pra marca entender quem você é logo de cara." },
@@ -101,7 +107,7 @@ export const MENTORIA_PAGE = {
       "Gravação e edição no CapCut na prática",
       "Modelos de abordagem e de proposta pra marcas",
     ],
-    scarcity: "Poucas vagas por mês, porque eu acompanho cada aluna de perto.",
+    scarcity: "Só 2 vagas por mês, pra eu conseguir te dar a melhor atenção. Me manda mensagem pra saber se ainda tem vaga.",
   },
 
   faq: [
@@ -118,6 +124,10 @@ export const MENTORIA_PAGE = {
       answer: "Serve. A Fabiana chegou sem saber quase nada de UGC e saiu com o portfólio pronto.",
     },
     {
+      question: "Quantas vagas tem?",
+      answer: "Só 2 por mês, pra eu conseguir te dar a melhor atenção. Me manda mensagem pra saber se ainda tem vaga este mês.",
+    },
+    {
       question: "Preciso de equipamento profissional?",
       answer: "Não. Dá pra começar só com o celular, e eu te mostro como gravar bem com o que você tem.",
     },
@@ -129,6 +139,6 @@ export const MENTORIA_PAGE = {
 
   final: {
     title: "Seu conteúdo pode virar a sua profissão.",
-    text: "Me chama no WhatsApp, me conta onde você está hoje e a gente começa.",
+    text: "São só 2 vagas por mês. Me manda mensagem pra saber se ainda tem a sua.",
   },
 };

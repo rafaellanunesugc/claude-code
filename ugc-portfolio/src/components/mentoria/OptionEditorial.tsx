@@ -95,6 +95,10 @@ export function OptionEditorial() {
               </li>
             ))}
           </ul>
+          <div className="mt-8 bg-[#5C0F24] p-6 text-[#FAF6F0]">
+            <p className="font-name text-2xl font-extrabold uppercase leading-tight">{M.personal.title}</p>
+            <p className="mt-3 leading-relaxed text-[#FAF6F0]/80">{M.personal.text}</p>
+          </div>
         </section>
 
         <section className="pb-14">
