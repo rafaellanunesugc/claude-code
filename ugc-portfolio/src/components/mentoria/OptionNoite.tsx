@@ -129,7 +129,7 @@ export function OptionNoite() {
         {/* Como funciona */}
         <section className={section}>
           <Label>Como funciona</Label>
-          <Title main="4 encontros," accent="30 dias comigo." />
+          <Title main="4 encontros," accent="60 dias comigo." />
           <div className="mt-8 space-y-3 md:mt-10 md:grid md:grid-cols-2 md:gap-4 md:space-y-0 lg:grid-cols-4">
             {M.steps.map((s, i) => (
               <div key={s.title} className={`${card} flex gap-4 p-5 md:flex-col md:p-7`}>
@@ -142,6 +142,41 @@ export function OptionNoite() {
             ))}
           </div>
           <p className="mt-6 text-sm leading-relaxed text-[#F3E6DD]/70 md:text-base">{M.stepsNote}</p>
+        </section>
+
+        {/* Bônus: painel de gestão da criadora */}
+        <section className={`${section} md:grid md:grid-cols-[1fr_1.5fr] md:items-center md:gap-14`}>
+          <div>
+            <Label>{M.panel.eyebrow}</Label>
+            <Title main={M.panel.title} accent={M.panel.accent} />
+            <p className="mt-6 leading-relaxed text-[#F3E6DD]/75 md:text-lg">{M.panel.text}</p>
+            <ul className="mt-6 space-y-2.5">
+              {M.panel.bullets.map((t) => (
+                <li key={t} className="flex gap-3 md:text-lg">
+                  <Check className="mt-0.5 h-5 w-5 flex-none text-[#E7A9B4] md:mt-1" />
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <figure className="mt-8 md:mt-0">
+            <div className="overflow-hidden rounded-2xl border border-[#F3E6DD]/15 bg-[#F3E6DD]/[0.06] shadow-2xl shadow-black/40">
+              <div className="flex gap-1.5 px-4 py-3">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#F3E6DD]/25" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#F3E6DD]/25" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#F3E6DD]/25" />
+              </div>
+              <Image
+                src="/images/mentoria/painel-criadora.jpg"
+                alt="Painel de gestão da criadora com tarefas do dia, prospecção e faturamento"
+                width={2000}
+                height={1226}
+                sizes="(min-width: 768px) 60vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
+            <figcaption className="mt-3 text-xs text-[#F3E6DD]/50">{M.panel.caption}</figcaption>
+          </figure>
         </section>
 
         {/* Depoimentos */}

@@ -31,7 +31,7 @@ export const MENTORIA = {
   title: "Mentoria",
   slogan: "Transformando conteúdo em profissão.",
   pitch:
-    "30 dias comigo, só você e eu. Nada de aula genérica: tudo pensado pro seu perfil, o seu nicho e o seu momento, até você fechar com marcas.",
+    "4 encontros e 60 dias de acompanhamento, só você e eu. Nada de aula genérica: tudo pensado pro seu perfil, o seu nicho e o seu momento, até você fechar com marcas.",
   proof: [
     { value: "+15", label: "alunas mentoradas" },
     { value: "+110", label: "campanhas pra marcas" },
@@ -44,7 +44,7 @@ export const MENTORIA = {
   ],
   bonus: "Entre um encontro e outro, eu acompanho o que você produz e ajusto tudo na prática.",
   price: "R$ 1.299",
-  priceNote: "ou em até 10x · 4 encontros individuais + 30 dias de acompanhamento. Só 2 vagas por mês.",
+  priceNote: "ou em até 10x · 4 encontros individuais + 60 dias de acompanhamento. Só 2 vagas por mês.",
   href: whatsappLink("Oi, Rafa! Quero garantir minha vaga na mentoria."),
   cta: "Quero minha vaga na mentoria",
 };

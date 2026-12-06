@@ -10,7 +10,7 @@ export const MENTORIA_PAGE = {
   hero: {
     eyebrow: "Mentoria individual para creators",
     title: "Eu te ajudo a faturar seus primeiros 5 dígitos com o digital.",
-    text: "Pra você, creator, que quer viver de UGC ou de influência. 30 dias comigo, 1:1, do perfil arrumado à primeira parceria paga.",
+    text: "Pra você, creator, que quer viver de UGC ou de influência. 4 encontros 1:1 e 60 dias de acompanhamento comigo, do perfil arrumado à primeira parceria paga.",
   },
 
   proof: [
@@ -70,7 +70,23 @@ export const MENTORIA_PAGE = {
     { title: "Portfólio", text: "Seu portfólio profissional montado e pronto pra enviar." },
     { title: "Abordagem e negociação", text: "Como achar as marcas certas, se apresentar e cobrar." },
   ],
-  stepsNote: "Entre um encontro e outro eu acompanho o que você produz pelo WhatsApp e ajusto tudo com você.",
+  stepsNote: "Durante 60 dias eu te acompanho no WhatsApp: vejo o que você produz e ajusto tudo com você.",
+
+  // Painel de gestão da criadora (imagem fictícia em public/images/mentoria/painel-criadora.jpg)
+  panel: {
+    eyebrow: "Bônus",
+    title: "Painel de gestão",
+    accent: "da criadora.",
+    text: "Você recebe o mesmo painel que eu uso pra organizar a minha rotina de criadora. Tudo num lugar só, pra você parar de se perder em print, bloco de notas e planilha.",
+    bullets: [
+      "Tarefas do dia e prioridades",
+      "Prospecção de marcas com meta diária",
+      "Orçamentos enviados e campanhas fechadas",
+      "Faturamento do mês e o que falta receber",
+      "Roteiros e calendário de conteúdo",
+    ],
+    caption: "Imagem ilustrativa, com dados fictícios.",
+  },
 
   testimonials: [
     {
@@ -126,7 +142,8 @@ export const MENTORIA_PAGE = {
     installments: "ou em até 10x no cartão",
     includes: [
       "4 encontros individuais ao vivo, comigo",
-      "Acompanhamento pelo WhatsApp por 30 dias",
+      "Acompanhamento comigo no WhatsApp por 60 dias",
+      "Painel de gestão da criadora (o mesmo que eu uso)",
       "Análise completa do seu perfil",
       "Portfólio profissional montado",
       "Gravação e edição no CapCut na prática",
