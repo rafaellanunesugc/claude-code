@@ -9,48 +9,32 @@ export function whatsappLink(message: string) {
   return `https://wa.me/55${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
+// Botão do CRIA: abre o WhatsApp da Rafa com mensagem pronta.
+export const CRIA_HREF = whatsappLink("Oi, Rafa! Vim pelo seu link da bio e quero saber mais sobre o CRIA.");
+
 export const LINKS_PROFILE = {
   name: "Rafa Nunes",
   role: "UGC Creator · Influenciadora · Mentora de Creators",
   bio: "Crio vídeos UGC e conteúdo de influência que fazem as marcas serem lembradas. E ensino quem tá começando a transformar conteúdo em parceria paga.",
-  photo: "/images/foto-capa.jpg",
+  photo: "/images/fotos/foto-estudio-bege.jpg",
   stats: [
-    { value: "+60", label: "marcas atendidas" },
+    { value: "+80", label: "marcas atendidas" },
     { value: "25K", label: "seguidores" },
     { value: "+15", label: "alunas" },
   ],
   email: "rafaellanunes.contato@gmail.com",
 };
 
-// Seção "Sou marca"
-export const BRAND_LINKS = [
-  {
-    title: "Ver meu portfólio",
-    description: "Meus vídeos, as marcas que já confiaram em mim e como eu trabalho",
-    href: "/portfolio",
-    icon: "briefcase" as const,
-    featured: true,
-  },
-  {
-    title: "Solicitar orçamento",
-    description: "Me chama no WhatsApp com a sua ideia de campanha e receba uma proposta sob medida",
-    href: whatsappLink("Olá, Rafa! Sou de uma marca e gostaria de solicitar um orçamento para uma campanha."),
-    icon: "send" as const,
-    featured: false,
-  },
-];
-
 // Seção "Sou creator": a mentoria em destaque, seguida dos outros produtos.
 export const MENTORIA = {
   tag: "Mentoria individual · vagas limitadas",
   title: "Mentoria",
   slogan: "Transformando conteúdo em profissão.",
-  photo: "/images/foto-mentoria.jpg",
   pitch:
     "30 dias comigo, só você e eu. Nada de aula genérica: tudo pensado pro seu perfil, o seu nicho e o seu momento, até você fechar com marcas.",
   proof: [
     { value: "+15", label: "alunas mentoradas" },
-    { value: "+60", label: "marcas que eu já atendi" },
+    { value: "+80", label: "marcas que eu já atendi" },
   ],
   steps: [
     { title: "Posicionamento e perfil", text: "Bio e direção pra marca entender quem você é logo de cara." },
@@ -112,36 +96,68 @@ export const COUPONS: Coupon[] = [
   },
 ];
 
-// Aba "Meu setup": os equipamentos que eu uso, com os meus links de afiliada.
-// Para cada produto:
-//   - `store`: loja do link ("Mercado Livre", "Amazon", "Shopee" ou outra)
-//   - `href`: o seu link de afiliada. Sem `href`, o cartão mostra "Link em breve".
-//   - `image`: foto do produto. Coloque o arquivo em public/images/setup/ e
-//     escreva o caminho, ex.: "/images/setup/celular.jpg". Sem foto, aparece um ícone.
-export type SetupProduct = {
+export const LINKS_SOCIALS = SOCIAL_LINKS;
+
+// Aba "Meu setup": equipamentos com link de afiliada.
+// Para adicionar um item: coloque a foto em public/images/setup/ e preencha
+// categoria, nome, loja e o seu link de afiliada. Com a lista vazia, a aba some.
+export type SetupStore = "Mercado Livre" | "Amazon" | "Shopee" | "Magalu" | "TikTok Shop" | "Outra loja";
+
+export type SetupItem = {
   category: string;
   name: string;
-  store?: string;
-  href?: string;
+  store: SetupStore;
+  href: string;
+  // Foto do produto em public/images/setup/. Sem foto, o item aparece só com o texto.
   image?: string;
 };
 
-export const SETUP = {
-  photo: "/images/about.jpg",
-  eyebrow: "Indicações",
-  title: "Meu setup",
-  accent: "de gravação.",
-  text: "Os equipamentos que eu uso de verdade pra gravar meus vídeos.",
-  // Aviso de afiliada: obrigatório por transparência (CONAR).
-  disclaimer: "Alguns links são de afiliada: se você comprar por eles, eu ganho uma pequena comissão e você não paga nada a mais.",
+export const SETUP_INTRO: {
+  photo?: string;
+  eyebrow: string;
+  title: string;
+  accent: string;
+  text: string;
+  disclosure: string;
+} = {
+  // Foto opcional do topo da aba (ex.: você com a câmera). Sem foto, o cartão fica só com o texto.
+  photo: undefined,
+  eyebrow: "Achadinhos",
+  title: "O que eu uso",
+  accent: "pra gravar.",
+  text: "Os equipamentos da minha rotina de criação. E lembra: você pode começar com o que já tem!",
+  disclosure:
+    "Links de afiliada: comprando por eles, você paga o mesmo preço e ainda me ajuda a continuar criando conteúdo.",
 };
 
-// EXEMPLOS: troque pelos seus produtos e links reais.
-export const SETUP_PRODUCTS: SetupProduct[] = [
-  { category: "Celular", name: "Meu celular" },
-  { category: "Iluminação", name: "Ring light" },
-  { category: "Áudio", name: "Microfone de lapela" },
-  { category: "Suporte", name: "Tripé de celular" },
+export const SETUP_ITEMS: SetupItem[] = [
+  { category: "Celular", name: "iPhone 17 Pro Max", store: "Mercado Livre", href: "https://meli.la/11ST6KG", image: "/images/setup/iphone-17-pro-max.jpg" },
+  { category: "Microfone", name: "Hollyland Lark A1", store: "Mercado Livre", href: "https://meli.la/2hMvGEC", image: "/images/setup/hollyland-lark-a1.jpg" },
+  {
+    category: "Iluminação",
+    name: "Ring Light LED Braço Duplo 45W + Tripé + Bolsa",
+    store: "Mercado Livre",
+    href: "https://meli.la/2mVWp7Z",
+    image: "/images/setup/ring-light-braco-duplo.jpg",
+  },
+  { category: "Acessório", name: "Tela Magnética", store: "Mercado Livre", href: "https://meli.la/1u75Lyu" },
+  {
+    category: "Iluminação",
+    name: "Lanterna VEDO",
+    store: "TikTok Shop",
+    href: "https://shop.tiktok.com/br/pdp/1737082375400490939?_t=ZS-99yRzLJfFiS",
+    image: "/images/setup/lanterna-vedo.jpg",
+  },
+  { category: "Tripé", name: "Tripé Magnético TT88", store: "Shopee", href: "https://s.shopee.com.br/AAHO8RVdxN", image: "/images/setup/tripe-magnetico-tt88.jpg" },
+  { category: "Iluminação", name: "Luz de Preenchimento RGB Tomate", store: "Shopee", href: "https://s.shopee.com.br/4fwRaDg4am" },
+  {
+    category: "Iluminação",
+    name: "Bastão de Luz Ulanzi UA20",
+    store: "Mercado Livre",
+    href: "https://meli.la/2uZv7n8",
+    image: "/images/setup/bastao-luz-ulanzi-ua20.jpg",
+  },
+  { category: "Iluminação", name: "Rebatedor Fotográfico", store: "Shopee", href: "https://s.shopee.com.br/5VVYZUjV5t" },
+  { category: "Suporte", name: "Suporte de Celular com Ventosa", store: "Shopee", href: "https://s.shopee.com.br/1qcGCpmVG9" },
+  { category: "Bateria", name: "Power Bank", store: "Shopee", href: "https://s.shopee.com.br/7AdmYiv7BE" },
 ];
-
-export const LINKS_SOCIALS = SOCIAL_LINKS;

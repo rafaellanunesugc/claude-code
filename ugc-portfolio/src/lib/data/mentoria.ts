@@ -1,64 +1,50 @@
-import { whatsappLink } from "@/lib/data/links";
-
-// Conteúdo da landing page da mentoria (/mentoria).
-// Preço, encontros e slogan vêm de MENTORIA em links.ts, pra ficar igual ao link da bio.
+// Conteúdo extra da página /mentoria. Preço, encontros, slogan e números
+// vêm de MENTORIA em links.ts (os mesmos do link da bio).
 // Para trocar qualquer texto desta página, é só editar aqui.
 
-export const MENTORIA_LP = {
-  heroTitle: "Mentoria 1:1",
-  heroAccent: "com a Rafa Nunes",
-  heroText:
-    "Você já cria conteúdo. Agora é hora de transformar isso em parceria paga. Em 30 dias, eu te acompanho de perto pra montar perfil, portfólio e abordagem até você estar pronta pra fechar com marcas.",
-
-  // "Isso é pra você se..."
+export const MENTORIA_PAGE = {
+  // "Pra quem é"
   forYou: [
     "Você grava conteúdo, mas ainda não sabe como cobrar por isso.",
     "Quer começar no UGC e não sabe por onde começar.",
     "Já mandou mensagem pra marca e ficou no vácuo.",
     "Não tem portfólio, ou tem e sente que ele não vende você.",
-    "Tem vergonha de se posicionar como profissional.",
-    "Cansou de curso genérico e quer alguém olhando o SEU perfil.",
+    "Cansou de conteúdo genérico e quer alguém olhando o SEU perfil.",
   ],
 
-  // O que muda depois da mentoria
+  // "Você sai com"
   outcomes: [
-    { title: "Perfil profissional", text: "Bio, destaques e direção clara: a marca entende quem você é em segundos." },
-    { title: "Portfólio pronto", text: "Um portfólio com cara de profissional, pronto pra mandar." },
-    { title: "Conteúdo que vende", text: "Vídeos com gancho, roteiro e estética de parceria paga." },
-    { title: "Lista de marcas + abordagem", text: "Saber quem procurar, o que mandar e quanto cobrar." },
+    { title: "Perfil profissional", text: "Bio e direção clara: a marca entende quem você é em segundos." },
+    { title: "Portfólio pronto", text: "Com cara de profissional, pronto pra mandar." },
+    { title: "Conteúdo que vende", text: "Vídeos com gancho, roteiro e cara de parceria paga." },
+    { title: "Abordagem e preço", text: "Quem procurar, o que mandar e quanto cobrar." },
   ],
 
-  // Por que 1:1
-  whyOneToOne: [
-    { title: "Só você e eu", text: "Os encontros são individuais. Nada de turma, nada de aula gravada." },
-    { title: "Pensado pro seu nicho", text: "Beleza, saúde, lifestyle, maternidade... a estratégia é montada pro seu perfil." },
-    { title: "Acompanhamento real", text: "Entre um encontro e outro, eu vejo o que você produz e ajusto com você." },
+  // "Quem vai te acompanhar"
+  about: [
+    "Sou UGC Creator e influenciadora em Goiânia, nos nichos de beleza, saúde e bem-estar.",
+    "Antes de criar conteúdo, passei 5 anos no corporativo, em eventos e na área comercial. Por isso eu sei o que a marca procura do outro lado: profissionalismo, clareza e entrega.",
+  ],
+  results: [
+    { value: "435 mil", label: "visualizações no orgânico para Nivea" },
+    { value: "337 mil", label: "visualizações para E-lens" },
+    { value: "243 mil", label: "visualizações para L'Oréal Paris" },
   ],
 
-  about: {
-    photo: "/images/about.jpg",
-    title: "Prazer, eu sou a Rafa",
-    paragraphs: [
-      "Sou UGC Creator e influenciadora em Goiânia, com mais de 60 marcas atendidas nos nichos de beleza, saúde e bem-estar.",
-      "Antes disso (e até hoje) trabalho com eventos e marketing no corporativo. Por isso eu sei o que a marca procura do outro lado: profissionalismo, clareza e entrega.",
-      "Na mentoria eu te passo exatamente o que eu faço no dia a dia, do roteiro à proposta, pra você não perder tempo tentando adivinhar.",
-    ],
-  },
-
-  // Depoimentos de alunas. Textos como elas escreveram.
-  // `context` aparece embaixo do nome (ex.: de qual turma/produto ela foi aluna).
+  // Depoimentos. Textos como as alunas escreveram.
+  // `context` aparece embaixo do nome (de qual turma ou produto ela foi aluna).
   testimonials: [
     {
       name: "Lidiane",
       context: "Aluna do CRIA",
       highlight: "Um divisor de águas na minha trajetória como UGC Creator!",
-      text: "Obrigada por tanto conhecimento, dedicação e por compartilharem tudo com a gente. Ainda estou tentando absorver tanta informação! A forma como vocês conduziram o curso foi excepcional, e o método mão na massa me tirou da zona de conforto e me fez enxergar novas possibilidades. Saio com muito aprendizado, inspiração e ainda mais vontade de crescer nessa jornada. Que venham os próximos capítulos! 🩷✨",
+      text: "Obrigada por tanto conhecimento, dedicação e por compartilharem tudo com a gente. A forma como vocês conduziram o curso foi excepcional, e o método mão na massa me tirou da zona de conforto e me fez enxergar novas possibilidades. Que venham os próximos capítulos! 🩷✨",
     },
     {
       name: "Isabella Júlia",
       context: "Aluna do CRIA",
       highlight: "Antes achava que sabia exatamente o que estava fazendo, mas vi que não sabia nem metade!",
-      text: "O CRIA foi muito importante na minha trajetória como UGC e para me tornar uma influ futuramente também. Foi muito rico todo o conhecimento que eu tive: entender como precificar meu trabalho, como negociar, como fazer a abordagem que realmente converte e profissionalizar a minha criação. Só tenho a agradecer por todo ensinamento ❤️",
+      text: "Foi muito rico todo o conhecimento que eu tive: entender como precificar meu trabalho, como negociar, como fazer a abordagem que realmente converte e profissionalizar a minha criação. Só tenho a agradecer por todo ensinamento ❤️",
     },
     {
       name: "Letycia Borges",
@@ -68,6 +54,7 @@ export const MENTORIA_LP = {
     },
   ],
 
+  // O que está incluso (caixa do investimento)
   includes: [
     "4 encontros individuais ao vivo, comigo",
     "Análise completa do seu perfil",
@@ -80,37 +67,24 @@ export const MENTORIA_LP = {
   faq: [
     {
       question: "Preciso ter muitos seguidores?",
-      answer:
-        "Não. No UGC a marca paga pelo vídeo, não pelo seu número de seguidores. Dá pra começar com o perfil pequeno.",
+      answer: "Não. No UGC a marca paga pelo vídeo, não pelo seu número de seguidores. Dá pra começar com o perfil pequeno.",
     },
     {
-      question: "Nunca fiz nenhum trabalho pago. A mentoria serve pra mim?",
-      answer:
-        "Serve, e foi pensada exatamente pra isso. A gente começa do seu momento atual, mesmo que seja do zero.",
+      question: "Nunca fiz trabalho pago. Serve pra mim?",
+      answer: "Serve, e foi pensada pra isso. A gente começa do seu momento atual, mesmo que seja do zero.",
     },
     {
       question: "Como funcionam os encontros?",
-      answer:
-        "São 4 encontros online e individuais, ao longo de 30 dias. Os horários são combinados comigo, de acordo com a sua rotina.",
+      answer: "São 4 encontros online e individuais, ao longo de 30 dias. Os horários são combinados comigo, de acordo com a sua rotina.",
     },
     {
-      question: "Preciso ter equipamento profissional?",
+      question: "Preciso de equipamento profissional?",
       answer: "Não. Dá pra fazer conteúdo de qualidade só com o celular, e eu te mostro como.",
     },
     {
-      question: "Vou ter garantia de fechar com marcas?",
+      question: "Tenho garantia de fechar com marcas?",
       answer:
-        "Ninguém pode garantir isso com honestidade. O que eu garanto é que você vai sair com perfil, portfólio e abordagem prontos, e sabendo exatamente o que fazer.",
-    },
-    {
-      question: "Como faço pra garantir minha vaga?",
-      answer:
-        "É só clicar no botão e me chamar no WhatsApp. Eu te explico tudo e a gente combina a data de início.",
+        "Ninguém pode garantir isso com honestidade. O que eu garanto é que você sai com perfil, portfólio e abordagem prontos, sabendo exatamente o que fazer.",
     },
   ],
-
-  finalTitle: "Seu conteúdo pode",
-  finalAccent: "virar profissão.",
-  finalText: "As vagas são limitadas porque eu acompanho cada aluna de perto.",
-  doubtHref: whatsappLink("Oi, Rafa! Vi a página da mentoria e fiquei com uma dúvida."),
 };

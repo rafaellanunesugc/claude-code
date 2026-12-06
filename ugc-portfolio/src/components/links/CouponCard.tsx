@@ -1,11 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
-import { Check, Copy } from "lucide-react";
+import { ArrowUpRight, Check, Copy } from "lucide-react";
 import type { Coupon } from "@/lib/data/links";
 
-export function CouponCard({ brand, code, logo, discount, href }: Coupon) {
+// Linha de cupom no estilo editorial do link da bio: número, marca, desconto e
+// o código num botão que copia.
+export function CouponCard({ n, brand, code, discount, href }: Coupon & { n: number }) {
   const [copied, setCopied] = useState(false);
 
   async function copy() {
@@ -18,40 +19,32 @@ export function CouponCard({ brand, code, logo, discount, href }: Coupon) {
     }
   }
 
-  const brandName = href ? (
-    <a href={href} target="_blank" rel="noopener noreferrer" className="hover:text-brand-700">
-      {brand} ↗
-    </a>
-  ) : (
-    brand
-  );
-
   return (
-    <div className="rounded-2xl border border-dashed border-wine-300 bg-white p-4">
-      <div className="flex items-center gap-3">
-        {logo ? (
-          <span className="relative h-12 w-12 flex-none overflow-hidden rounded-full border border-ink-900/10 bg-white">
-            <Image src={logo} alt={brand} fill sizes="48px" className="object-cover" />
-          </span>
-        ) : (
-          <span className="flex h-12 w-12 flex-none items-center justify-center rounded-full bg-ink-900 font-display text-xl text-white">
-            {brand.charAt(0)}
-          </span>
-        )}
+    <div className="border-b border-duo/20 py-5">
+      <div className="flex items-baseline gap-4">
+        <span className="text-sm text-duo/60">{String(n).padStart(2, "0")}</span>
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-wine-600">{discount ?? "Cupom"}</p>
-          <p className="mt-0.5 font-semibold text-ink-900">{brandName}</p>
+          {href ? (
+            <a href={href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-bold">
+              {brand} <ArrowUpRight className="h-4 w-4" />
+            </a>
+          ) : (
+            <p className="font-bold">{brand}</p>
+          )}
+          <p className="text-xs text-duo/60">{discount ?? "Cupom de desconto"}</p>
         </div>
       </div>
       <button
         type="button"
         onClick={copy}
-        className="mt-3 flex w-full items-center justify-center gap-2 rounded-full bg-blush-100 px-4 py-2.5 font-mono text-sm font-semibold text-ink-900 transition hover:bg-blush-200"
+        className="mt-4 flex w-full items-center justify-between border border-duo/30 px-4 py-3 text-left transition hover:bg-duo hover:text-duo-off"
         aria-label={`Copiar cupom ${code}`}
       >
-        {code}
-        {copied ? <Check className="h-4 w-4 text-brand-600" /> : <Copy className="h-4 w-4 text-ink-700" />}
-        <span className="font-sans text-xs font-normal text-ink-700/70">{copied ? "copiado!" : "copiar"}</span>
+        <span className="font-mono text-sm font-semibold">{code}</span>
+        <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em]">
+          {copied ? "Copiado" : "Copiar"}
+          {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
+        </span>
       </button>
     </div>
   );

@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useActionState, useEffect, useRef } from "react";
 import { useFormStatus } from "react-dom";
 import { logFormOpened, submitContactForm } from "@/lib/actions/public";
@@ -47,21 +46,12 @@ export function ContactForm({ t }: { t: Translations["contact"] }) {
   }, [state.status]);
 
   return (
-    <section id="contato" className="mx-auto max-w-6xl px-5 py-16">
+    <section id="contato" className="bg-cream py-16">
+      <div className="mx-auto max-w-6xl px-5">
       <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <h2 className="text-2xl font-bold text-ink-900 md:text-3xl">{t.title}</h2>
           <p className="mt-2 text-ink-700">{t.subtitle}</p>
-
-          <div className="relative mt-6 aspect-[4/5] w-full max-w-xs overflow-hidden rounded-2xl">
-            <Image
-              src="/images/ugc-unboxing-bg.jpg"
-              alt="Rafa Nunes"
-              fill
-              sizes="320px"
-              className="object-cover"
-            />
-          </div>
 
           <div className="mt-6 space-y-3">
             {SOCIAL_LINKS.map((link) => (
@@ -171,6 +161,7 @@ export function ContactForm({ t }: { t: Translations["contact"] }) {
             )}
           </div>
         </form>
+      </div>
       </div>
     </section>
   );

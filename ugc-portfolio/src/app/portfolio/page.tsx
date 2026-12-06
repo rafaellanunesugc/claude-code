@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Rafa Nunes | Portfólio UGC",
   description:
-    "Portfólio de vídeos UGC e conteúdo de influenciadora da Rafa Nunes. +60 marcas atendidas. Solicite uma proposta para a sua campanha.",
+    "Portfólio de vídeos UGC e conteúdo de influenciadora da Rafa Nunes. +80 marcas atendidas. Solicite uma proposta para a sua campanha.",
   alternates: { canonical: "/portfolio" },
 };
 

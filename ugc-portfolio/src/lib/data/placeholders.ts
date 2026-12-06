@@ -124,6 +124,15 @@ export const PORTFOLIO_VIDEOS: PortfolioVideo[] = [
 // exibição no portfólio, e os mais recentes devem aparecer primeiro.
 export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
   {
+    id: "ugc-skincare-organico",
+    category: "ugc",
+    niche: "Beleza",
+    youtubeId: "JPZnVicxNf4",
+    gradient: "from-brand-500 via-ink-800 to-brand-300",
+    title: "Skincare",
+    format: "orgânico",
+  },
+  {
     id: "ugc-don-cream",
     category: "ugc",
     niche: "Alimentação",
@@ -138,7 +147,7 @@ export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     niche: "Tecnologia",
     youtubeId: "MMxeHitAygg",
     gradient: "from-brand-500 via-ink-900 to-brand-700",
-    title: "Novo Mundo — Black Friday",
+    title: "Novo Mundo: Black Friday",
     format: "anúncio",
   },
   {
@@ -156,7 +165,7 @@ export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     niche: "Tecnologia",
     youtubeId: "7FOnq5q0wDg",
     gradient: "from-brand-300 via-brand-500 to-ink-800",
-    title: "Novo Mundo — Black Friday",
+    title: "Novo Mundo: Black Friday",
     format: "anúncio",
   },
   {
@@ -165,7 +174,7 @@ export const REAL_PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     niche: "Tecnologia",
     youtubeId: "ApHKr1IFer4",
     gradient: "from-brand-600 via-ink-800 to-ink-900",
-    title: "Novo Mundo — Black Friday",
+    title: "Novo Mundo: Black Friday",
     format: "anúncio",
   },
   {
@@ -503,15 +512,15 @@ export const BUDGET_RANGES = [
   "A combinar",
 ];
 
-export const FEEDBACK_TYPES = ["resultado", "depoimento", "depoimento", "depoimento"] as const;
-
 export type PortfolioPhoto = { src: string; alt: string };
 
 // Fotos reais de bastidores e entregas — adicionar aqui conforme a Rafa for mandando.
 export const PORTFOLIO_PHOTOS: PortfolioPhoto[] = [
+  { src: "/images/fotos/foto-bloomie-flora.jpg", alt: "Rafa Nunes com o Flora da Bloomie Wellness" },
   { src: "/images/fotos/foto-eudora-siage.jpg", alt: "Rafa Nunes com a caixa do perfume Eudora Siàge" },
   { src: "/images/fotos/foto-ox-nutre.jpg", alt: "Rafa Nunes aplicando o óleo nutritivo 3 em 1 da OX" },
   { src: "/images/fotos/foto-acuvue-oasys.jpg", alt: "Rafa Nunes com as lentes de contato Acuvue Oasys" },
   { src: "/images/fotos/foto-serum-skincare.jpg", alt: "Rafa Nunes com um sérum de skincare" },
-  { src: "/images/fotos/foto-popozuda.jpg", alt: "Rafa Nunes com o hidratante corporal Popozuda" },
+  { src: "/images/fotos/foto-bloomie-flora-2.jpg", alt: "Rafa Nunes brindando com o Flora da Bloomie Wellness" },
+  { src: "/images/fotos/foto-brisalys-niacinamida.jpg", alt: "Rafa Nunes aplicando o sérum de niacinamida da Brisalys" },
 ];
