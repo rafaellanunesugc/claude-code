@@ -85,6 +85,31 @@ export const MENTORIA_PAGE = {
       highlight: "Vale a pena, e valeu cada centavo!",
       text: "Eu fiz um curso que foi muito bom, mas ainda fiquei com muitas dúvidas sobre como fazer na prática. Quis fazer a mentoria particular porque sentia mais dificuldade, e foi tudo maravilhoso! Ela sempre esteve disponível pra tirar minhas dúvidas. Até quando eu estava desanimada, com medo de não dar certo, ela estava ali presente. Aprendi gravação, ângulos, como abordar as marcas, como negociar e até a parte burocrática, que muita gente esquece.",
     },
+    // Alunas do CRIA
+    {
+      name: "Lidiane",
+      context: "Aluna do CRIA",
+      highlight: "Um divisor de águas na minha trajetória como UGC Creator! 🩷✨",
+      text: "Obrigada por tanto conhecimento, dedicação e por compartilharem tudo com a gente. A forma como vocês conduziram o curso foi excepcional, e o método mão na massa me tirou da zona de conforto e me fez enxergar novas possibilidades. Saio com muito aprendizado, inspiração e ainda mais vontade de crescer nessa jornada. Que venham os próximos capítulos!",
+    },
+    {
+      name: "Isabella Júlia",
+      context: "Aluna do CRIA",
+      highlight: "Antes achava que sabia exatamente o que estava fazendo, mas vi que não sabia nem metade!",
+      text: "O CRIA foi muito importante na minha trajetória como UGC e para me tornar uma influ futuramente também. Foi muito rico todo o conhecimento que eu tive: entender como precificar meu trabalho, como negociar, como fazer a abordagem que realmente converte e profissionalizar a minha criação. Só tenho a agradecer por todo ensinamento ❤️",
+    },
+    {
+      name: "Paula",
+      context: "Aluna do CRIA",
+      highlight: "Hoje, sinto-me muito mais preparada e segura para iniciar esta caminhada.",
+      text: "Quero agradecer à Rafaella por todo o conhecimento e dedicação partilhados ao longo deste curso. Foi uma experiência muito enriquecedora, que me ajudou a compreender aspectos muito importantes do universo UGC, esclarecendo dúvidas e trazendo uma visão muito mais clara sobre este mercado e as suas possibilidades. Mais do que conhecimento, o curso trouxe-me a motivação, a orientação e a confiança de que precisava para dar os próximos passos. Muito obrigada, Rafaella, por contribuir para este começo! ❤️",
+    },
+    {
+      name: "Letycia Borges",
+      context: "Aluna do CRIA",
+      highlight: "Achei tudo muito bem explicado, com orientações claras e bastante aprendizado.",
+      text: "Gostei bastante do curso! Não conseguia participar das aulas ao vivo, mas sempre assistia as gravações e consegui acompanhar muito bem o conteúdo. Foi uma experiência muito positiva. ❤️",
+    },
   ],
 
   about: {
