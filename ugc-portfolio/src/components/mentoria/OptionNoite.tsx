@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Playfair_Display } from "next/font/google";
 import { Check } from "lucide-react";
 import { Cta, Faq, M, pad } from "@/components/mentoria/shared";
+import { TestimonialsCarousel } from "@/components/mentoria/TestimonialsCarousel";
 
 // Página da mentoria · visual "Premium noite": fundo vinho quase preto, creme e rosé,
 // títulos com toque em serifa itálica. No celular é uma coluna só; a partir de
@@ -147,17 +148,7 @@ export function OptionNoite() {
         <section className={section}>
           <Label>Quem já fez</Label>
           <Title main="Palavra" accent="das alunas." />
-          <div className="mt-8 space-y-4 md:mt-10 md:grid md:grid-cols-2 md:gap-6 md:space-y-0">
-            {M.testimonials.map((t) => (
-              <figure key={t.name} className="rounded-2xl bg-[#F3E6DD] p-6 text-[#1A0A0F] md:p-9">
-                <p className={`${serif.className} text-2xl leading-snug text-[#7A1F33] md:text-3xl`}>“{t.highlight}”</p>
-                <p className="mt-4 text-sm leading-relaxed text-[#1A0A0F]/75 md:text-base">{t.text}</p>
-                <figcaption className="mt-5 text-xs font-semibold uppercase tracking-[0.25em] text-[#1A0A0F]/60">
-                  {t.name} · {t.context}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
+          <TestimonialsCarousel items={M.testimonials} serifClass={serif.className} />
         </section>
 
         {/* Sobre + investimento */}
