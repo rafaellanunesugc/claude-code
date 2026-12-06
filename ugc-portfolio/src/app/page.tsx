@@ -54,7 +54,7 @@ export default function LinksPage() {
 
   return (
     <main className="min-h-screen bg-duo-off font-sans text-duo" style={themeStyle(THEMES.marrom)}>
-      <div className="mx-auto max-w-md px-5">
+      <div className="mx-auto max-w-md px-5 md:max-w-6xl md:px-10">
         {/* Cabeçalho */}
         <header className="flex items-center justify-between gap-4 border-b border-duo/20 py-6">
           <div>
@@ -71,8 +71,9 @@ export default function LinksPage() {
           </a>
         </header>
 
+        <div className="md:grid md:grid-cols-2 md:gap-16 md:pt-6">
         {/* Caminhos */}
-        <nav aria-label="Caminhos" className="pt-8">
+        <nav aria-label="Caminhos" className="pt-8 md:order-2 md:pt-10">
           <Eyebrow>Comece por aqui</Eyebrow>
           <div className="mt-4 border-t border-duo/20">
             {paths.map((item, i) => (
@@ -82,13 +83,13 @@ export default function LinksPage() {
         </nav>
 
         {/* Abertura */}
-        <section className="py-10">
+        <section className="py-10 md:order-1">
           <div className="relative aspect-[4/5] w-full overflow-hidden bg-duo/10">
-            <Image src={LINKS_PROFILE.photo} alt={LINKS_PROFILE.name} fill sizes="448px" className="object-cover object-[center_25%]" priority />
+            <Image src={LINKS_PROFILE.photo} alt={LINKS_PROFILE.name} fill sizes="(min-width: 768px) 50vw, 448px" className="object-cover object-[center_25%]" priority />
           </div>
           <div className="mt-8">
             <Eyebrow>{LINKS_PROFILE.role}</Eyebrow>
-            <h1 className="mt-4 font-name text-[2.9rem] font-extrabold uppercase leading-[0.95] tracking-tight">
+            <h1 className="mt-4 font-name text-[2.9rem] font-extrabold uppercase leading-[0.95] tracking-tight md:text-6xl">
               Conteúdo que vira resultado.
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-duo/80">{LINKS_PROFILE.bio}</p>
@@ -102,16 +103,16 @@ export default function LinksPage() {
             ))}
           </div>
         </section>
-
+        </div>
       </div>
 
       {/* Para marcas */}
-      <section id="marca" className="scroll-mt-4 bg-duo py-14 text-duo-off">
-        <div className="mx-auto max-w-md px-5">
+      <section id="marca" className="scroll-mt-4 bg-duo py-14 text-duo-off md:py-24">
+        <div className="mx-auto max-w-md px-5 md:max-w-6xl md:px-10">
           <Eyebrow light>Para marcas</Eyebrow>
           <Headline light>Vídeos que vendem pra sua marca.</Headline>
           <p className="mt-5 leading-relaxed text-duo-off/80">Escolha como prefere começar.</p>
-          <div className="mt-8 space-y-4">
+          <div className="mt-8 space-y-4 md:grid md:grid-cols-2 md:gap-6 md:space-y-0">
             {/* Opção 1: contratar direto (destaque) */}
             <a href="/contratar" className="group block bg-duo-off p-6 text-duo transition hover:opacity-95">
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-duo/70">Opção 01</p>
@@ -152,30 +153,26 @@ export default function LinksPage() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-md px-5">
-        {/* Mentoria: em bordô, como na página /mentoria */}
-      </div>
+      {/* Mentoria: em bordô, como na página /mentoria */}
       <section id="mentoria" className="scroll-mt-4 bg-duo-off text-duo" style={themeStyle(THEMES.bordo)}>
-        <div className="mx-auto max-w-md px-5 py-14">
+        <div className="mx-auto max-w-md px-5 md:max-w-6xl md:px-10 py-14 md:py-24">
           <MentoriaContent />
           <a href="/mentoria" className="mt-8 inline-flex items-center gap-2 text-sm font-semibold underline underline-offset-4">
             Ver a página completa da mentoria <ArrowUpRight className="h-4 w-4" />
           </a>
         </div>
       </section>
-      <div className="mx-auto max-w-md px-5">
-      </div>
 
       {/* Meu setup */}
-      <section id="setup" className="scroll-mt-4 bg-duo/[0.07] py-14">
-        <div className="mx-auto max-w-md px-5">
+      <section id="setup" className="scroll-mt-4 bg-duo/[0.07] py-14 md:py-24">
+        <div className="mx-auto max-w-md px-5 md:max-w-6xl md:px-10">
           <Eyebrow>{SETUP_INTRO.eyebrow}</Eyebrow>
           <Headline>
             {SETUP_INTRO.title} {SETUP_INTRO.accent}
           </Headline>
           <p className="mt-5 leading-relaxed text-duo/80">{SETUP_INTRO.text}</p>
 
-          <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-8">
+          <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-4 md:gap-x-6">
             {withPhoto.map((item) => (
               <a key={item.name} href={item.href} target="_blank" rel="noopener noreferrer sponsored" className="group block">
                 <span className="relative block aspect-[4/5] overflow-hidden bg-duo-off">
@@ -193,7 +190,7 @@ export default function LinksPage() {
           </div>
 
           {textOnly.length > 0 && (
-            <div className="mt-10 border-t border-duo/20">
+            <div className="mt-10 border-t border-duo/20 md:grid md:grid-cols-2 md:gap-x-10">
               {textOnly.map((item, i) => (
                 <a
                   key={item.name}
@@ -219,10 +216,10 @@ export default function LinksPage() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-md px-5">
+      <div className="mx-auto max-w-md px-5 md:max-w-6xl md:px-10">
         {/* Cupons */}
         {COUPONS.length > 0 && (
-          <section id="cupons" className="scroll-mt-4 py-14">
+          <section id="cupons" className="scroll-mt-4 py-14 md:max-w-2xl md:py-24">
             <Eyebrow>Descontos que eu uso</Eyebrow>
             <Headline>Meus cupons.</Headline>
             <div className="mt-6 border-t border-duo/20">
@@ -235,8 +232,8 @@ export default function LinksPage() {
       </div>
 
       {/* Fechamento */}
-      <section className="bg-duo py-14 text-duo-off">
-        <div className="mx-auto max-w-md px-5">
+      <section className="bg-duo py-14 text-duo-off md:py-24">
+        <div className="mx-auto max-w-md px-5 md:max-w-6xl md:px-10">
           <Eyebrow light>Vamos criar juntas</Eyebrow>
           <Headline light>Ficou com alguma dúvida?</Headline>
           <p className="mt-5 leading-relaxed text-duo-off/80">Me manda uma mensagem. Quem responde sou eu.</p>
@@ -261,7 +258,7 @@ export default function LinksPage() {
         </div>
       </section>
 
-      <footer className="mx-auto max-w-md px-5 py-8 text-xs uppercase tracking-[0.25em] text-duo/60">
+      <footer className="mx-auto max-w-md px-5 md:max-w-6xl md:px-10 py-8 text-xs uppercase tracking-[0.25em] text-duo/60">
         © {new Date().getFullYear()} {LINKS_PROFILE.name} · Goiânia-GO
       </footer>
     </main>

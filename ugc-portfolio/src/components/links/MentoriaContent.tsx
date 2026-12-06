@@ -5,6 +5,8 @@ import { Eyebrow, Headline, IndexRow, SolidButton, pad } from "@/components/link
 export function MentoriaContent({ showProducts = true }: { showProducts?: boolean }) {
   return (
     <>
+    <div className="md:grid md:grid-cols-2 md:gap-16">
+    <div>
     <Eyebrow>{MENTORIA.tag}</Eyebrow>
     <Headline>{MENTORIA.slogan}</Headline>
     <p className="mt-8 text-lg leading-relaxed text-duo/80">{MENTORIA.pitch}</p>
@@ -18,7 +20,9 @@ export function MentoriaContent({ showProducts = true }: { showProducts?: boolea
       ))}
     </div>
     
-    <div className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8">
+    </div>
+    <div>
+    <div className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 md:mt-0">
       {MENTORIA.steps.map((step, i) => (
         <div key={step.title}>
           <p className="text-sm text-duo/60">
@@ -41,6 +45,9 @@ export function MentoriaContent({ showProducts = true }: { showProducts?: boolea
       <p className="mt-3 text-xs text-duo/60">Você fala direto comigo no WhatsApp.</p>
     </div>
     
+    </div>
+    </div>
+
     {showProducts && CREATOR_PRODUCTS.length > 0 && (
       <div className="mt-12">
         <Eyebrow>Em breve</Eyebrow>
