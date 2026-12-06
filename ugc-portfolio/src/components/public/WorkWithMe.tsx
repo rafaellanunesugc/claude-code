@@ -1,4 +1,3 @@
-import Image from "next/image";
 import {
   Calendar,
   Lightbulb,
@@ -29,24 +28,14 @@ export function WorkWithMe({ t }: { t: Translations["work"] }) {
   return (
     <section id="trabalhar-comigo" className="bg-cream py-16">
       <div className="mx-auto max-w-3xl px-5">
-        <div className="relative overflow-hidden rounded-2xl">
-          <Image
-            src="/images/foto-principal.jpg"
-            alt=""
-            width={1200}
-            height={900}
-            className="h-64 w-full object-cover sm:h-80"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/70 to-ink-900/20" />
-          <div className="absolute inset-0 flex flex-col justify-end p-6 sm:p-8">
-            <p className="text-xs font-semibold uppercase tracking-wide text-cream/80">
-              {t.eyebrow}
-            </p>
-            <h2 className="mt-2 text-3xl font-bold leading-tight text-cream md:text-4xl">
-              {t.formats.length} <em className="text-brand-200">{t.titleSuffix}</em>
-            </h2>
-            <p className="mt-2 max-w-md text-sm text-cream/85">{t.scrollHint}</p>
-          </div>
+        <div className="relative overflow-hidden rounded-2xl bg-ink-900 p-6 sm:p-8">
+          <p className="text-xs font-semibold uppercase tracking-wide text-cream/80">
+            {t.eyebrow}
+          </p>
+          <h2 className="mt-2 text-3xl font-bold leading-tight text-cream md:text-4xl">
+            {t.formats.length} <em className="text-brand-200">{t.titleSuffix}</em>
+          </h2>
+          <p className="mt-2 max-w-md text-sm text-cream/85">{t.scrollHint}</p>
         </div>
         <p className="mt-3 text-center text-sm text-ink-700/70">{t.localNote}</p>
 
