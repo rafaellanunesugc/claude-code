@@ -47,7 +47,35 @@ export const CONSULTORIA_PAGE = {
   journey: {
     title: "Do seguidor",
     accent: "ao cliente.",
-    steps: [
+    panel: {
+    eyebrow: "Bônus",
+    title: "Painel de gestão",
+    accent: "pra sua rotina.",
+    text: "Você recebe um painel de gestão adaptado pra sua profissão, o mesmo modelo que eu uso pra me organizar. Conteúdo, agenda e faturamento num lugar só, pra você parar de se perder entre atendimento, post e planilha.",
+    bullets: [
+      "Tarefas do dia e prioridades",
+      "Calendário e roteiros de conteúdo",
+      "Clientes novos e de onde eles vieram",
+      "Mensagens e agendamentos pra responder",
+      "Faturamento do mês e a sua meta",
+    ],
+    caption: "Imagem ilustrativa, com dados fictícios.",
+  },
+
+  offer: {
+    title: "Vagas limitadas",
+    text: "O formato e o investimento são definidos junto com você, de acordo com a sua área e o seu momento.",
+    includes: [
+      "Diagnóstico do seu perfil e do seu público",
+      "Estratégia de conteúdo pra sua profissão",
+      "Roteiro, gravação e edição na prática",
+      "Acompanhamento comigo no WhatsApp",
+      "Painel de gestão adaptado pra sua rotina",
+    ],
+    scarcity: "Me chama no WhatsApp pra saber se ainda tem vaga.",
+  },
+
+  steps: [
       { title: "Te encontra", text: "Um vídeo responde uma dúvida que ela tinha." },
       { title: "Se identifica", text: "Ela percebe que você entende o problema dela." },
       { title: "Confia", text: "Acompanha seus conteúdos e vê como você trabalha." },
@@ -87,7 +115,35 @@ export const CONSULTORIA_PAGE = {
   difference: {
     title: "Você entende da sua área.",
     accent: "Eu entendo de conteúdo e de venda.",
-    text: "Sou formada em Marketing, passei 6 anos no corporativo como head comercial liderando equipes de vendas e hoje vivo de criação de conteúdo, com mais de 110 campanhas feitas pra marcas. Eu sei o que faz alguém parar no vídeo e o que faz essa pessoa comprar. Juntas, a gente traduz o seu conhecimento em conteúdo que vende o seu serviço.",
+    text: "Sou formanda em Marketing, passei 6 anos no corporativo como head comercial liderando equipes de vendas e hoje vivo de criação de conteúdo, com mais de 110 campanhas feitas pra marcas. Eu sei o que faz alguém parar no vídeo e o que faz essa pessoa comprar. Juntas, a gente traduz o seu conhecimento em conteúdo que vende o seu serviço.",
+  },
+
+  panel: {
+    eyebrow: "Bônus",
+    title: "Painel de gestão",
+    accent: "pra sua rotina.",
+    text: "Você recebe um painel de gestão adaptado pra sua profissão, o mesmo modelo que eu uso pra me organizar. Conteúdo, agenda e faturamento num lugar só, pra você parar de se perder entre atendimento, post e planilha.",
+    bullets: [
+      "Tarefas do dia e prioridades",
+      "Calendário e roteiros de conteúdo",
+      "Clientes novos e de onde eles vieram",
+      "Mensagens e agendamentos pra responder",
+      "Faturamento do mês e a sua meta",
+    ],
+    caption: "Imagem ilustrativa, com dados fictícios.",
+  },
+
+  offer: {
+    title: "Vagas limitadas",
+    text: "O formato e o investimento são definidos junto com você, de acordo com a sua área e o seu momento.",
+    includes: [
+      "Diagnóstico do seu perfil e do seu público",
+      "Estratégia de conteúdo pra sua profissão",
+      "Roteiro, gravação e edição na prática",
+      "Acompanhamento comigo no WhatsApp",
+      "Painel de gestão adaptado pra sua rotina",
+    ],
+    scarcity: "Me chama no WhatsApp pra saber se ainda tem vaga.",
   },
 
   steps: [

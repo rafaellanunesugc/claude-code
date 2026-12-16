@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { Check } from "lucide-react";
 import { CONSULTORIA_PAGE as C } from "@/lib/data/consultoria";
+import { MENTORIA_PAGE } from "@/lib/data/mentoria";
+import { TestimonialsCarousel } from "@/components/mentoria/TestimonialsCarousel";
 import { Accent, FaqList, Label, LinkButton, Title, bg, card, ctaClass, section, serif, wrap } from "@/components/mentoria/noite";
 
 const pad = (n: number) => String(n).padStart(2, "0");
@@ -23,14 +25,14 @@ export function ConsultoriaPage() {
         <header className={`${wrap} absolute inset-x-0 top-0 z-10 flex items-center justify-between py-5 md:static md:py-8`}>
           <a href="/" className="font-name text-lg font-extrabold uppercase md:text-xl">Rafa Nunes</a>
           <div className="flex items-center gap-4">
-            <span className="rounded-full border border-[#F3E6DD]/30 bg-[#1A0A0F]/40 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.25em]">Consultoria</span>
-            <Cta className={`hidden text-sm lg:inline-flex ${ctaClass} py-2.5`} />
+            <span className="rounded-full border border-[#F3E6DD]/30 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.25em]">Consultoria</span>
+            <Cta className={`hidden text-sm md:inline-flex ${ctaClass} py-2.5`} />
           </div>
         </header>
 
         <div className={`${wrap} md:grid md:grid-cols-[1.1fr_1fr] md:items-center md:gap-12 md:pb-10`}>
           <div className="relative -mx-5 aspect-[3/4] overflow-hidden md:order-2 md:mx-0 md:aspect-[4/5]">
-            <Image src="/images/portrait-2.jpg" alt="Rafa Nunes" fill sizes="(min-width: 768px) 50vw, 448px" className="object-cover object-top" priority />
+            <Image src="/images/foto-capa-2.png" alt="Rafa Nunes" fill sizes="(min-width: 768px) 50vw, 448px" className="object-cover object-top md:origin-[50%_30%] md:scale-[1.3]" priority />
             <div className="absolute inset-0 bg-gradient-to-t from-[#1A0A0F] via-[#1A0A0F]/30 to-transparent md:via-transparent" />
           </div>
           <div className="relative -mt-40 md:order-1 md:mt-0">
@@ -120,16 +122,39 @@ export function ConsultoriaPage() {
           </div>
         </section>
 
-        {/* Diferencial */}
-        <section className={`${section} md:grid md:grid-cols-[auto_1fr] md:items-center md:gap-16`}>
-          <div className="relative mx-auto h-40 w-40 overflow-hidden rounded-full ring-2 ring-[#E7A9B4] md:h-64 md:w-64">
-            <Image src="/images/fotos/foto-estudio-bege.jpg" alt="Rafa Nunes" fill sizes="256px" className="object-cover" />
+        {/* Bônus: painel de gestão adaptado */}
+        <section className={`${section} md:grid md:grid-cols-[1fr_1.5fr] md:items-center md:gap-14`}>
+          <div>
+            <Label>{C.panel.eyebrow}</Label>
+            <Title main={C.panel.title} accent={C.panel.accent} />
+            <p className="mt-6 leading-relaxed text-[#F3E6DD]/75 md:text-lg">{C.panel.text}</p>
+            <ul className="mt-6 space-y-2.5">
+              {C.panel.bullets.map((t) => (
+                <li key={t} className="flex gap-3 md:text-lg">
+                  <Check className="mt-0.5 h-5 w-5 flex-none text-[#E7A9B4] md:mt-1" />
+                  {t}
+                </li>
+              ))}
+            </ul>
           </div>
-          <div className="mt-8 md:mt-0">
-            <Label>Quem vai te acompanhar</Label>
-            <Title main={C.difference.title} accent={C.difference.accent} />
-            <p className="mt-6 leading-relaxed text-[#F3E6DD]/75 md:text-lg">{C.difference.text}</p>
-          </div>
+          <figure className="mt-8 md:mt-0">
+            <div className="overflow-hidden rounded-2xl border border-[#F3E6DD]/15 bg-[#F3E6DD]/[0.06] shadow-2xl shadow-black/40">
+              <div className="flex gap-1.5 px-4 py-3">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#F3E6DD]/25" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#F3E6DD]/25" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#F3E6DD]/25" />
+              </div>
+              <Image
+                src="/images/mentoria/painel-profissional.jpg"
+                alt="Painel de gestão com tarefas do dia, conteúdo da semana e faturamento"
+                width={2000}
+                height={1226}
+                sizes="(min-width: 768px) 60vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
+            <figcaption className="mt-3 text-xs text-[#F3E6DD]/50">{C.panel.caption}</figcaption>
+          </figure>
         </section>
 
         {/* Como funciona */}
@@ -150,6 +175,48 @@ export function ConsultoriaPage() {
           <div className="mt-6 rounded-2xl border border-[#E7A9B4]/40 p-6 md:p-8">
             <p className={`${serif.className} text-2xl leading-snug text-[#E7A9B4] md:text-3xl`}>{C.personal.title}</p>
             <p className="mt-3 leading-relaxed text-[#F3E6DD]/80 md:text-lg">{C.personal.text}</p>
+          </div>
+        </section>
+
+        {/* Depoimentos */}
+        <section className={section}>
+          <Label>Quem já fez</Label>
+          <Title main="Palavra" accent="das alunas." />
+          <TestimonialsCarousel items={MENTORIA_PAGE.testimonials} serifClass={serif.className} />
+        </section>
+
+        {/* Sobre + vagas */}
+        <section className={`${section} md:grid md:grid-cols-2 md:items-center md:gap-16`}>
+          <div>
+            <div className="flex items-center gap-4 md:block">
+              <div className="relative h-20 w-20 flex-none overflow-hidden rounded-full ring-2 ring-[#E7A9B4] md:h-40 md:w-40">
+                <Image src="/images/fotos/foto-estudio-bege.jpg" alt="Rafa Nunes" fill sizes="160px" className="object-cover" />
+              </div>
+              <div className="md:mt-8">
+                <Label>Quem vai te acompanhar</Label>
+                <p className={`${serif.className} mt-1 text-3xl text-[#F3E6DD] md:mt-3 md:text-5xl`}>{MENTORIA_PAGE.about.title}</p>
+              </div>
+            </div>
+            <p className="mt-6 font-display text-xl font-semibold leading-snug md:text-2xl">
+              {C.difference.title} <Accent>{C.difference.accent}</Accent>
+            </p>
+            <p className="mt-4 leading-relaxed text-[#F3E6DD]/80 md:text-lg">{C.difference.text}</p>
+          </div>
+
+          <div className="mt-16 rounded-3xl border border-[#E7A9B4]/40 bg-gradient-to-b from-[#5C0F24] to-[#2A0F16] p-7 text-center md:mt-0 md:p-10">
+            <Label>Consultoria individual</Label>
+            <p className="mt-4 font-display text-5xl font-bold md:text-6xl">{C.offer.title}</p>
+            <p className="mt-3 text-[#F3E6DD]/75 md:text-lg">{C.offer.text}</p>
+            <ul className="mt-6 space-y-2 text-left text-sm md:text-base">
+              {C.offer.includes.map((t) => (
+                <li key={t} className="flex gap-2">
+                  <Check className="mt-0.5 h-4 w-4 flex-none text-[#E7A9B4]" />
+                  {t}
+                </li>
+              ))}
+            </ul>
+            <Cta className={`mt-7 w-full ${ctaClass}`} />
+            <p className="mt-3 text-xs text-[#F3E6DD]/60 md:text-sm">{C.offer.scarcity}</p>
           </div>
         </section>
 
