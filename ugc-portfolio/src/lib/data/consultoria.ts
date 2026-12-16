@@ -47,35 +47,7 @@ export const CONSULTORIA_PAGE = {
   journey: {
     title: "Do seguidor",
     accent: "ao cliente.",
-    panel: {
-    eyebrow: "Bônus",
-    title: "Painel de gestão",
-    accent: "pra sua rotina.",
-    text: "Você recebe um painel de gestão adaptado pra sua profissão, o mesmo modelo que eu uso pra me organizar. Conteúdo, agenda e faturamento num lugar só, pra você parar de se perder entre atendimento, post e planilha.",
-    bullets: [
-      "Tarefas do dia e prioridades",
-      "Calendário e roteiros de conteúdo",
-      "Clientes novos e de onde eles vieram",
-      "Mensagens e agendamentos pra responder",
-      "Faturamento do mês e a sua meta",
-    ],
-    caption: "Imagem ilustrativa, com dados fictícios.",
-  },
-
-  offer: {
-    title: "Vagas limitadas",
-    text: "O formato e o investimento são definidos junto com você, de acordo com a sua área e o seu momento.",
-    includes: [
-      "Diagnóstico do seu perfil e do seu público",
-      "Estratégia de conteúdo pra sua profissão",
-      "Roteiro, gravação e edição na prática",
-      "Acompanhamento comigo no WhatsApp",
-      "Painel de gestão adaptado pra sua rotina",
-    ],
-    scarcity: "Me chama no WhatsApp pra saber se ainda tem vaga.",
-  },
-
-  steps: [
+    steps: [
       { title: "Te encontra", text: "Um vídeo responde uma dúvida que ela tinha." },
       { title: "Se identifica", text: "Ela percebe que você entende o problema dela." },
       { title: "Confia", text: "Acompanha seus conteúdos e vê como você trabalha." },
@@ -134,8 +106,8 @@ export const CONSULTORIA_PAGE = {
   },
 
   offer: {
-    title: "Vagas limitadas",
-    text: "O formato e o investimento são definidos junto com você, de acordo com a sua área e o seu momento.",
+    price: "R$ 1.100",
+    installments: "ou em até 10x no cartão",
     includes: [
       "Diagnóstico do seu perfil e do seu público",
       "Estratégia de conteúdo pra sua profissão",
@@ -143,7 +115,7 @@ export const CONSULTORIA_PAGE = {
       "Acompanhamento comigo no WhatsApp",
       "Painel de gestão adaptado pra sua rotina",
     ],
-    scarcity: "Me chama no WhatsApp pra saber se ainda tem vaga.",
+    scarcity: "As vagas são limitadas. Me chama no WhatsApp pra saber se ainda tem a sua.",
   },
 
   steps: [
@@ -179,8 +151,8 @@ export const CONSULTORIA_PAGE = {
       answer: "A mentoria é pra quem quer viver de criação de conteúdo e trabalhar com marcas, como UGC ou influenciadora. A consultoria é pra quem quer usar o conteúdo pra vender o próprio serviço.",
     },
     {
-      question: "Quanto custa e como funciona?",
-      answer: "Depende do formato que faz sentido pra você. Me chama no WhatsApp, me conta sua área e o seu momento, que eu te explico tudo.",
+      question: "Quanto custa?",
+      answer: "R$ 1.100 à vista ou parcelado em até 10x no cartão. Me chama no WhatsApp que eu te passo tudo.",
     },
   ],
 

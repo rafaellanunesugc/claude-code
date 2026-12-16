@@ -145,8 +145,8 @@ export function ConsultoriaPage() {
                 <span className="h-2.5 w-2.5 rounded-full bg-[#F3E6DD]/25" />
               </div>
               <Image
-                src="/images/mentoria/painel-profissional.jpg"
-                alt="Painel de gestão com tarefas do dia, conteúdo da semana e faturamento"
+                src="/images/mentoria/painel-dermatologista.jpg"
+                alt="Painel de gestão de uma dermatologista com tarefas do dia, conteúdo da semana e faturamento"
                 width={2000}
                 height={1226}
                 sizes="(min-width: 768px) 60vw, 100vw"
@@ -204,9 +204,9 @@ export function ConsultoriaPage() {
           </div>
 
           <div className="mt-16 rounded-3xl border border-[#E7A9B4]/40 bg-gradient-to-b from-[#5C0F24] to-[#2A0F16] p-7 text-center md:mt-0 md:p-10">
-            <Label>Consultoria individual</Label>
-            <p className="mt-4 font-display text-5xl font-bold md:text-6xl">{C.offer.title}</p>
-            <p className="mt-3 text-[#F3E6DD]/75 md:text-lg">{C.offer.text}</p>
+            <Label>Investimento</Label>
+            <p className="mt-4 font-display text-6xl font-bold md:text-7xl">{C.offer.price}</p>
+            <p className="mt-1 text-[#F3E6DD]/75 md:text-lg">{C.offer.installments}</p>
             <ul className="mt-6 space-y-2 text-left text-sm md:text-base">
               {C.offer.includes.map((t) => (
                 <li key={t} className="flex gap-2">
