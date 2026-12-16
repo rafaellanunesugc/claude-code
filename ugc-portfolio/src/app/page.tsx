@@ -47,6 +47,7 @@ export default function LinksPage() {
   // Caminhos principais de quem chega pelo link da bio.
   const paths = [
     { title: "CRIA", description: "O método pra transformar conteúdo em profissão", href: CRIA_HREF },
+    { title: "Consultoria", description: "Pra profissionais: atraia clientes com conteúdo", href: "/consultoria" },
     { title: "Portfólio", description: "Pra marcas: meus vídeos e como me contratar", href: "#marca" },
     { title: "Achadinhos", description: "O que eu uso pra gravar, com link", href: "#setup" },
     { title: "Cupons", description: "Descontos das marcas que eu uso", href: "#cupons" },
