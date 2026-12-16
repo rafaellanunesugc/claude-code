@@ -106,7 +106,7 @@ export const CONSULTORIA_PAGE = {
   },
 
   offer: {
-    price: "R$ 1.100",
+    price: "R$ 1.199",
     installments: "ou em até 10x no cartão",
     includes: [
       "Diagnóstico do seu perfil e do seu público",
@@ -152,7 +152,7 @@ export const CONSULTORIA_PAGE = {
     },
     {
       question: "Quanto custa?",
-      answer: "R$ 1.100 à vista ou parcelado em até 10x no cartão. Me chama no WhatsApp que eu te passo tudo.",
+      answer: "R$ 1.199 à vista ou parcelado em até 10x no cartão. Me chama no WhatsApp que eu te passo tudo.",
     },
   ],
 
